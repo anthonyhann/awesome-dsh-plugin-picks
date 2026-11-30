@@ -67,6 +67,8 @@ const upgradable = list.filter((p) => {
 const out = [];
 out.push('# awesome-dsh-plugin-picks');
 out.push('');
+out.push('**[→ 打开在线清单（带搜索）](https://anthonyhann.github.io/awesome-dsh-plugin-picks/)**');
+out.push('');
 out.push('**只收真装过的 DSH 插件。** 一份「团队实测制」的精选清单——每一条都能答出谁验的、什么版本。');
 out.push('');
 out.push(`\`${list.length}\` 条 · 🟢 本机实测 \`${localCount}\` 条 · 覆盖 \`${filled.length}/${CATEGORIES.length}\` 类 · \`${hasInstall}\` 条有公开安装源${upgradable.length ? ` · \`${upgradable.length}\` 条有新版` : ''}`);
@@ -98,6 +100,20 @@ out.push('dsh plugin --profile web add <包名>   # 装完重启 DSH 生效');
 out.push('```');
 out.push('');
 out.push('标「本地包」的条目是私有或本地路径安装，**你机器上装不到**——留在清单里是为了记录我们实际在用，不是提供安装入口。');
+out.push('');
+out.push('## 分类索引');
+out.push('');
+out.push('| 分类 | 条目 | 实测 | 有新版 |');
+out.push('|---|---:|---:|---:|');
+for (const cat of filled) {
+  const items = byCat[cat];
+  const loc = items.filter((x) => x.verified?.status === 'local-run').length;
+  const up = items.filter((x) => {
+    const k = pkgOf(x); const l = k && latest[k]?.latest;
+    return l && x.verified?.pluginVersion && cmpVer(x.verified.pluginVersion, l) < 0;
+  }).length;
+  out.push(`| [${LABEL[cat]}](#${cat}) | ${items.length} | ${loc} | ${up || '—'} |`);
+}
 out.push('');
 out.push('## 目录');
 out.push('');
