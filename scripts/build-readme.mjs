@@ -12,6 +12,41 @@ const LABEL = {
 const BADGE = { 'local-run': '🟢 实测', 'source-read': '🟡 核过', 'community-cited': '⚪ 社区' };
 
 const data = JSON.parse(readFileSync(new URL('../data/plugins.json', import.meta.url), 'utf8'));
+
+// 最新版本数据（CI 每日同步，可能不存在）
+let latest = {};
+try {
+  const l = JSON.parse(readFileSync(new URL('../data/latest.json', import.meta.url), 'utf8'));
+  latest = l.packages || {};
+} catch { /* 首次运行时还没生成，忽略 */ }
+
+const pkgOf = (p) => {
+  if (!p.install) return null;
+  const m = p.install.match(/add\s+(.+)$/);
+  if (!m) return null;
+  const spec = m[1].trim().replace(/^['"]|['"]$/g, '');
+  if (/^(github:|git\+|https?:|file:|link:)/.test(spec)) return null;
+  const at = spec.lastIndexOf('@');
+  return at > 0 ? spec.slice(0, at) : spec;
+};
+
+// 朴素 semver 比较：返回 <0 表示 a 旧于 b
+const cmpVer = (a, b) => {
+  const pa = String(a).replace(/^v/, '').split(/[.+-]/);
+  const pb = String(b).replace(/^v/, '').split(/[.+-]/);
+  for (let i = 0; i < Math.max(pa.length, pb.length); i++) {
+    const x = pa[i], y = pb[i];
+    if (x === undefined) return -1;
+    if (y === undefined) return 1;
+    const nx = parseInt(x, 10), ny = parseInt(y, 10);
+    if (!isNaN(nx) && !isNaN(ny)) { if (nx !== ny) return nx - ny; continue; }
+    if (x === y) continue;
+    const xNum = /^\d/.test(x), yNum = /^\d/.test(y);
+    if (xNum !== yNum) return xNum ? 1 : -1;
+    return x < y ? -1 : 1;
+  }
+  return 0;
+};
 const list = (Array.isArray(data) ? data : data.plugins).slice().sort((a, b) => {
   const rank = (x) => ['local-run', 'source-read', 'community-cited'].indexOf(x.verified?.status ?? '');
   return rank(a) - rank(b) || a.name.localeCompare(b.name);
@@ -23,13 +58,18 @@ const filled = CATEGORIES.filter((c) => byCat[c]);
 const empty = CATEGORIES.filter((c) => !byCat[c]);
 const localCount = list.filter((p) => p.verified?.status === 'local-run').length;
 const hasInstall = list.filter((p) => p.install).length;
+const upgradable = list.filter((p) => {
+  const k = pkgOf(p);
+  const l = k && latest[k]?.latest;
+  return l && p.verified?.pluginVersion && cmpVer(p.verified.pluginVersion, l) < 0;
+});
 
 const out = [];
 out.push('# awesome-dsh-plugin-picks');
 out.push('');
 out.push('**只收真装过的 DSH 插件。** 一份「团队实测制」的精选清单——每一条都能答出谁验的、什么版本。');
 out.push('');
-out.push(`\`${list.length}\` 条 · 🟢 本机实测 \`${localCount}\` 条 · 覆盖 \`${filled.length}/${CATEGORIES.length}\` 类 · \`${hasInstall}\` 条有公开安装源`);
+out.push(`\`${list.length}\` 条 · 🟢 本机实测 \`${localCount}\` 条 · 覆盖 \`${filled.length}/${CATEGORIES.length}\` 类 · \`${hasInstall}\` 条有公开安装源${upgradable.length ? ` · \`${upgradable.length}\` 条有新版` : ''}`);
 out.push('');
 out.push('[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)');
 out.push('[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)');
@@ -69,14 +109,37 @@ out.push('');
 for (const cat of filled) {
   out.push(`### ${LABEL[cat]}`);
   out.push('');
-  out.push('| 状态 | 插件 | 版本 | 一句话 |');
-  out.push('|---|---|---|---|');
+  out.push('| 状态 | 插件 | 版本 | 最新 | 一句话 |');
+  out.push('|---|---|---|---|---|');
   for (const p of byCat[cat]) {
     const v = p.verified?.pluginVersion || '—';
     const name = p.upstream ? `[${p.name}](${p.upstream})` : `${p.name}`;
     const tag = p.install ? '' : ' *（本地包）*';
-    out.push(`| ${BADGE[p.verified?.status] || '—'} | ${name}${tag} | \`${v}\` | ${p.summary} |`);
+    const k = pkgOf(p);
+    const lv = k && latest[k]?.latest;
+    let cell = '—';
+    if (lv && v !== '—') {
+      cell = cmpVer(v, lv) < 0 ? `\`${lv}\` ⬆` : `\`${lv}\``;
+    }
+    out.push(`| ${BADGE[p.verified?.status] || '—'} | ${name}${tag} | \`${v}\` | ${cell} | ${p.summary} |`);
   }
+  out.push('');
+}
+
+if (upgradable.length) {
+  out.push('## 该升级了');
+  out.push('');
+  out.push(`以下 ${upgradable.length} 条本机实测版本落后于 npm 最新版（数据每日自动同步）：`);
+  out.push('');
+  out.push('| 插件 | 本机实测 | npm 最新 |');
+  out.push('|---|---|---|');
+  for (const p of upgradable.sort((a, b) => a.name.localeCompare(b.name))) {
+    const lv = latest[pkgOf(p)].latest;
+    const nm = p.upstream ? `[${p.name}](${p.upstream})` : p.name;
+    out.push(`| ${nm} | \`${p.verified.pluginVersion}\` | \`${lv}\` |`);
+  }
+  out.push('');
+  out.push('清单记的是**我们实际跑过的版本**，不是最新版——这是它的立身之本。但版本落后会带来已知 bug 与缺失特性，所以单独列出来供升级决策。');
   out.push('');
 }
 
