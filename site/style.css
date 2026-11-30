@@ -3,9 +3,11 @@
    设计依据：ui-ux-pro-max skill（--design-system，variance 8 / motion 5 / density 8）
      · Style   : Brutalism（硬边 / 0 圆角 / 可见边框 / 不对称）
        + Cyberpunk UI 的深色霓虹点缀（neon glow / terminal / HUD）
-     · Colors  : bg #0B0B10 · fg #F8FAFC · card #1E1E23 · muted #232328
-                 border #1E293B · accent #3B82F6（launch blue）· neon #00FFFF
-                 danger #EF4444
+     · Palette : ui-ux-pro-max · colors.csv -> Developer Tool / IDE
+                 bg #0F172A · fg #F8FAFC · card #1B2336 · muted #272F42
+                 border #475569 · accent #22C55E(run green) · danger #EF4444
+     · Style   : ui-ux-pro-max · styles.csv -> Dark Mode (OLED)
+                 minimal glow · visible focus · color-scheme dark
      · Type    : Skill 推荐 Share Tech Mono / Fira Code（Google Fonts）——
                  本站零外部依赖且国内访问 Google Fonts 不可靠，改用系统等宽栈，
                  中文回落 PingFang SC。依 skill 规则 mono 不用 bold 堆重量。
@@ -16,25 +18,35 @@
    ========================================================================== */
 
 :root{
-  --bg:#0B0B10;
-  --card:#1E1E23;
-  --muted:#232328;
-  --border:#1E293B;
+  color-scheme:dark;
+
+  /* 色板原值，未自创：ui-ux-pro-max colors.csv -> Developer Tool / IDE
+     风格规则：styles.csv -> Dark Mode (OLED)，minimal glow / 可见焦点 / 无浅色默认 */
+  --bg:#0F172A;
+  --card:#1B2336;
+  --muted:#272F42;
+  --border:#475569;
   --fg:#F8FAFC;
   --muted-fg:#94A3B8;
 
-  --accent:#3B82F6;        /* launch blue：主交互 */
-  --neon:#00FFFF;          /* cyan：仅点缀（边框辉光/焦点） */
-  --danger:#EF4444;        /* 过期 / 本地包 */
-  --ok:#22C55E;            /* 🟢 实测 */
-  --warn:#FBBF24;          /* 🟡 核过 */
+  --primary:#1E293B;       /* 次级面板底 */
+  --secondary:#334155;     /* 分隔线 / 悬停边 */
+  --accent:#22C55E;        /* run green：主交互（替代旧 launch blue） */
+  --on-accent:#0F172A;     /* accent 上的文字 = palette on_accent */
+  --ring:#FFFFFF;          /* 焦点环 = palette ring */
+  --danger:#EF4444;
+
+  --ok:#22C55E;            /* 🟢 实测 = run green */
+  --warn:#94A3B8;          /* 有新版：中性提示；红色只留给危险 */
   --dim:#94A3B8;           /* ⚪ 社区 */
+  --neon:var(--accent);    /* 旧规则名保留，指向 accent，避免漏改 */
 
   --line:1px solid var(--border);
-  --line-strong:1px solid #2C3A52;
+  --line-strong:1px solid var(--secondary);
 
   /* 拉丁用等宽，中文自动回落苹方 —— mono 栈里没有中文字形，浏览器逐字回退 */
-  --mono:ui-monospace,"SF Mono",SFMono-Regular,"JetBrains Mono",Menlo,Consolas,
+  /* 按 skill 的 Developer Mono 配对把 JetBrains Mono 提到首位；未安装时自动回落系统等宽 */
+  --mono:"JetBrains Mono",ui-monospace,"SF Mono",SFMono-Regular,Menlo,Consolas,
          "Liberation Mono","PingFang SC","Hiragino Sans GB","Microsoft YaHei",monospace;
 }
 
@@ -54,7 +66,7 @@ body{
   background-repeat:no-repeat,repeat,repeat;
 }
 
-a{color:var(--fg);text-decoration:none;border-bottom:1px solid #2C3A52}
+a{color:var(--fg);text-decoration:none;border-bottom:1px solid var(--secondary)}
 a:hover{color:var(--neon);border-bottom-color:var(--neon)}
 a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{
   outline:2px solid var(--neon);outline-offset:2px;
@@ -75,7 +87,7 @@ h1{
 h1 .slash{color:var(--accent);padding:0 .06em}
 .lede{margin:16px 0 0;max-width:36em;color:var(--muted-fg);font-size:14px;line-height:1.7}
 .lede em{
-  font-style:normal;background:var(--neon);color:#0B0B10;
+  font-style:normal;background:var(--neon);color:var(--on-accent);
   padding:0 .3em;font-weight:400;
 }
 
@@ -107,14 +119,14 @@ h1 .slash{color:var(--accent);padding:0 .06em}
 }
 .searchbox:focus-within{
   border-color:var(--neon);
-  box-shadow:0 0 0 1px var(--neon),0 0 20px rgba(0,255,255,.18);
+  box-shadow:0 0 0 1px var(--neon),0 0 20px rgba(34,197,94,.18);
 }
 .searchbox .mark{color:var(--neon);line-height:1;font-size:15px}
 .searchbox input{
   flex:1;border:0;outline:0;background:transparent;
   padding:13px 0;font-family:var(--mono);font-size:14px;color:var(--fg);
 }
-.searchbox input::placeholder{color:#5B6B80}
+.searchbox input::placeholder{color:var(--muted-fg)}
 
 .pills{display:flex;flex-wrap:wrap;border:var(--line-strong);background:var(--card)}
 .pills button{
@@ -125,9 +137,9 @@ h1 .slash{color:var(--accent);padding:0 .06em}
   transition:color .15s,background .15s;
 }
 .pills button:last-child{border-right:0}
-.pills button:hover{color:var(--neon);background:rgba(0,255,255,.07)}
+.pills button:hover{color:var(--neon);background:rgba(34,197,94,.07)}
 .pills button[aria-pressed="true"]{
-  background:var(--accent);color:#fff;
+  background:var(--accent);color:var(--on-accent);
   box-shadow:inset 0 0 0 1px rgba(255,255,255,.18);
 }
 
@@ -137,7 +149,7 @@ select{
   padding:11px 10px;min-height:44px;cursor:pointer;outline:0;
   transition:border-color .15s;
 }
-select:hover{border-color:#3D5273}
+select:hover{border-color:var(--muted-fg)}
 select:focus{border-color:var(--neon)}
 
 /* ---------- 结果行 ---------- */
@@ -153,7 +165,7 @@ main{padding:0 clamp(20px,5vw,72px) 64px}
   padding:8px 12px;min-height:40px;transition:.15s;
 }
 .switch:hover{border-color:var(--neon);color:var(--neon)}
-.switch[aria-pressed="true"]{background:var(--danger);border-color:var(--danger);color:#fff}
+.switch[aria-pressed="true"]{background:var(--danger);border-color:var(--danger);color:var(--on-accent)}
 
 /* 行式列表：刻意不用卡片栅格（density 8 → 紧凑） */
 .rows{list-style:none;margin:0;padding:0}
@@ -180,13 +192,13 @@ main{padding:0 clamp(20px,5vw,72px) 64px}
 .row:nth-child(11){animation-delay:.22s}
 .row:nth-child(12){animation-delay:.24s}
 
-.row:hover{background:rgba(0,255,255,.045);box-shadow:inset 3px 0 0 var(--neon)}
+.row:hover{background:rgba(34,197,94,.045);box-shadow:inset 3px 0 0 var(--neon)}
 .row .edge{background:var(--ok);align-self:stretch;min-height:32px}
 .row.is-stale .edge{background:var(--warn)}
 
 .row .name{font-size:15.5px;line-height:1.35;word-break:break-word}
 .row .name small{
-  display:block;font-size:10.5px;color:#5B6B80;
+  display:block;font-size:10.5px;color:var(--muted-fg);
   margin-top:4px;letter-spacing:0;
 }
 .row .desc{margin:2px 0 0;color:var(--muted-fg);font-size:13px;line-height:1.6}
@@ -212,8 +224,8 @@ main{padding:0 clamp(20px,5vw,72px) 64px}
   border:1px solid var(--border);background:transparent;color:var(--muted-fg);
   padding:6px 10px;min-height:32px;transition:.15s;
 }
-.copy:hover{border-color:var(--neon);color:var(--neon);background:rgba(0,255,255,.07)}
-.copy.done{background:var(--ok);border-color:var(--ok);color:#0B0B10}
+.copy:hover{border-color:var(--neon);color:var(--neon);background:rgba(34,197,94,.07)}
+.copy.done{background:var(--ok);border-color:var(--ok);color:var(--on-accent)}
 
 .cat-head{
   grid-column:1/-1;display:flex;align-items:baseline;gap:10px;
@@ -221,7 +233,7 @@ main{padding:0 clamp(20px,5vw,72px) 64px}
   text-transform:uppercase;color:var(--accent);
   border-bottom:1px solid rgba(59,130,246,.28);
 }
-.cat-head span{font-size:10.5px;letter-spacing:0;color:#5B6B80}
+.cat-head span{font-size:10.5px;letter-spacing:0;color:var(--muted-fg)}
 
 .empty{color:var(--muted-fg);padding:44px 0;text-align:center;font-size:13px}
 
