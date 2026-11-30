@@ -108,3 +108,49 @@ git add -A && git commit -m "add: <插件名>"
 - fork 后无实质改动的
 - 要求关闭沙箱、提权、全盘读写且**不写风险说明**的
 - 同功能重复提交（同功能只留最好的一条，其余进 backlog）
+
+---
+
+## 八、维护者须知（运维三坑）
+
+以下三条是 2026-11-30 建站与首发时实际踩到的，不看会重踩。
+
+### 1. Pages 必须先启用，再跑 `configure-pages`
+
+`pages` workflow 用 `actions/configure-pages@v5`。**如果仓库 Settings → Pages 的 Source 还没设成「GitHub Actions」，这一步必挂在第 4 步**，前 3 步（checkout / setup-node / 组装站点）都会显示成功，很容易误判成 workflow 写错了。
+
+判定方法：查 `GET /repos/{owner}/{repo}/pages`，返回 `404 Not Found` 就是没启用。
+
+正确顺序：**先网页启用 Pages → 再 push 或手动 Run workflow**。启用后重跑一次就过（本次 `pages #2` 失败、`pages #3` 成功，代码没改）。
+
+### 2. fine-grained token 的仓库角色 admin ≠ 有 Administration API 权限
+
+仓库页显示你在该项目里是 `admin`（`permissions.admin: true`），**不代表**手上的 fine-grained PAT 能调仓库设置类 API。
+
+实测：同一个 token 下
+- `GET /repos/{owner}/{repo}` → 200，`permissions` 全 true
+- `PATCH /repos/{owner}/{repo}`（设描述）→ `Resource not accessible by personal access token`
+- `POST /repos/{owner}/{repo}/pages`（启 Pages）→ 同上
+
+要能做这些，得去 https://github.com/settings/personal-access-tokens 给 token **显式勾选** `Administration: Read and write`（改设置）和 `Pages: Read and write`（启 Pages）。
+
+还有个连带坑：fine-grained token 绑定仓库范围。如果它选的是 **Only select repositories**，新建的仓库不在授权列表里，权限给满也动不了。先看顶部 **Repository access** 是 All 还是 Only select。
+
+**这些设置类操作做不了时，别反复重试**——权限不会因为重试变好，直接交给网页操作更快。
+
+### 3. SSH 与 `api.github.com` 是两条独立通道
+
+一个通不代表另一个通。本次实测同一时刻：`ssh git@github.com` 认证成功（`Hi <user>! You've successfully authenticated`），而 `curl https://api.github.com` 间歇性 `SSL_ERROR_SYSCALL`。
+
+所以：
+- **推送走 SSH**（`git@github.com:owner/repo.git`），别用 HTTPS
+- **元数据/设置走 API**，失败就重试一两次，仍失败按上一条处理
+- **探测连通性不要打 `github.com` 主站**——主站返回 200 不代表 git 协议能通，也不代表 API 能通；要测哪条通道就测哪条
+
+### 顺手一条：`raw.githubusercontent.com` 有 CDN 缓存
+
+push 成功后立刻 curl raw 拿到的**可能是旧内容**。判断是否真推上去，用这两条之一：
+- `git rev-parse HEAD` 与 `git ls-remote origin refs/heads/main` 相同
+- 走 API 查 `GET /repos/{owner}/{repo}/commits?per_page=1`
+
+不要用 raw 的即时内容做判断，否则会误以为 push 失败而重复推送。
