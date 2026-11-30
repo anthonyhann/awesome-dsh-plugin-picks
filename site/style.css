@@ -150,6 +150,7 @@ svg{vertical-align:middle}
   font-family:var(--head);font-weight:700;
   font-size:clamp(38px,7vw,76px);line-height:1.03;letter-spacing:-.035em;
   margin:24px 0 0;
+  text-wrap:balance;
   animation:rise .7s cubic-bezier(.22,1,.36,1) backwards;
 }
 .hero h1 .grad{
@@ -162,6 +163,7 @@ svg{vertical-align:middle}
 .sub{
   max-width:44em;margin:22px auto 0;color:var(--ink-2);
   font-size:clamp(14.5px,1.5vw,16.5px);line-height:1.75;
+  text-wrap:pretty;
   animation:rise .7s .05s cubic-bezier(.22,1,.36,1) backwards;
 }
 .cta{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin-top:30px;animation:rise .7s .1s cubic-bezier(.22,1,.36,1) backwards}
