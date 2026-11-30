@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>awesome-dsh-plugin-picks · 只收真装过的 DSH 插件</title>
+<meta name="description" content="团队实测制的 DSH 插件精选清单：每条都记着谁验的、什么版本、该不该升级。">
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+<header class="masthead">
+  <div class="mast-left">
+    <h1>awesome<span class="slash">/</span>dsh-plugin-picks</h1>
+    <p class="lede">只收真装过的 DSH 插件。每条都能答出<em>谁验的、什么版本</em>。</p>
+  </div>
+  <dl class="mast-stats" id="stats">
+    <div><dt>条目</dt><dd id="s-total">—</dd></div>
+    <div><dt>实测</dt><dd id="s-local">—</dd></div>
+    <div><dt>有新版</dt><dd id="s-up">—</dd></div>
+    <div><dt>覆盖类目</dt><dd id="s-cat">—</dd></div>
+  </dl>
+</header>
+
+<div class="rule"></div>
+
+<section class="controls">
+  <label class="searchbox">
+    <span class="mark" aria-hidden="true">⌕</span>
+    <input id="q" type="search" placeholder="搜插件名 / 一句话 / 标签…" autocomplete="off" autofocus>
+  </label>
+  <div class="pills" id="cats"></div>
+  <select id="sort" aria-label="排序">
+    <option value="cat">按分类</option>
+    <option value="name">按名称</option>
+    <option value="stale">按落后版本</option>
+  </select>
+</section>
+
+<main>
+  <div class="resultline">
+    <span id="count">—</span>
+    <button id="onlyUp" class="switch" type="button" aria-pressed="false">只看有新版</button>
+  </div>
+  <ul class="rows" id="rows"></ul>
+  <p class="empty" id="empty" hidden>没有匹配的条目。</p>
+</main>
+
+<footer>
+  <p><strong>收录标准</strong>：🟢 本机装上并实际用过（记版本）· 🟡 读过源码核过功能 · ⚪ 仅社区收录，只进 backlog 不进本表。</p>
+  <p>带 <span class="tag-local">本地包</span> 的条目是私有或本地路径安装，你机器上装不到——留着是记录我们真在用，不是给安装入口。</p>
+  <p>数据源：<a href="./data/plugins.json">plugins.json</a>（人工真源）· <a href="./data/latest.json">latest.json</a>（每日自动同步 npm）· <a href="https://github.com/anthonyhann/awesome-dsh-plugin-picks">GitHub 仓库</a></p>
+</footer>
+
+<script src="./app.js"></script>
+</body>
+</html>
