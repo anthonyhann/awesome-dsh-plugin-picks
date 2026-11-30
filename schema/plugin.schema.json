@@ -1,0 +1,46 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "awesome-dsh-plugin-picks / data/plugins.json",
+  "type": "object",
+  "required": ["schemaVersion", "updated", "plugins"],
+  "properties": {
+    "schemaVersion": { "type": "integer", "const": 1 },
+    "updated": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$" },
+    "criteria": { "type": "string" },
+    "plugins": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "name", "category", "summary", "verified", "risk"],
+        "additionalProperties": false,
+        "properties": {
+          "id": { "type": "string", "minLength": 2 },
+          "name": { "type": "string", "minLength": 1 },
+          "category": {
+            "type": "string",
+            "enum": ["ui","theme","session","memory","dev","design","test","performance","tools","skill","workflow","notify","model","runtime"]
+          },
+          "summary": { "type": "string", "minLength": 4, "maxLength": 80 },
+          "install": { "type": ["string", "null"] },
+          "verified": {
+            "type": "object",
+            "required": ["status", "date"],
+            "additionalProperties": false,
+            "properties": {
+              "status": { "type": "string", "enum": ["local-run", "source-read", "community-cited"] },
+              "dshVersion": { "type": ["string", "null"] },
+              "pluginVersion": { "type": ["string", "null"] },
+              "date": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$" },
+              "note": { "type": "string" }
+            }
+          },
+          "upstream": { "type": ["string", "null"], "pattern": "^https://" },
+          "sources": { "type": "array", "items": { "type": "string" } },
+          "tags": { "type": "array", "items": { "type": "string" } },
+          "risk": { "type": "string", "enum": ["low", "medium", "high"] },
+          "riskNote": { "type": "string" }
+        }
+      }
+    }
+  }
+}

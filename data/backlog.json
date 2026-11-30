@@ -1,0 +1,42 @@
+{
+  "note": "community-cited 候补区：仅被社区清单收录、尚未本机核读的插件。不进主表、不上 README。核读通过后移入 plugins.json 并把 status 升为 source-read。",
+  "items": [
+    {
+      "category": "theme",
+      "candidates": [
+        { "id": "BeiZi6/dsh-theme-plugin", "summary": "主题工作室：5 套预设 + 完全自定义浅深配色，热切换", "source": "beancookie" },
+        { "id": "ink5897/dsh-theme-kit", "summary": "32 款预设主题、动态壁纸、纸纹纹理、分区透明度", "source": "beancookie" },
+        { "id": "wsxwj123/theme-gallery", "summary": "15 个精选主题家族，跟随原生浅深模式", "source": "beancookie" },
+        { "id": "zhtx2024/dsh-skin-switcher", "summary": "设置页新增皮肤页，自动发现已装皮肤并一键切换", "source": "beancookie" }
+      ]
+    },
+    {
+      "category": "test",
+      "candidates": [
+        { "id": "BiBoyang/dsh-eval-harness", "summary": "插件评测框架：YAML 用例驱动真实 headless agent，baseline 做 CI 回归门禁", "source": "beancookie" },
+        { "id": "suimi8/dsh-test-runner", "summary": "结构化测试运行：识别 Vitest/Jest/pytest/node:test 并解析失败", "source": "beancookie" },
+        { "id": "PerryLink/dsh-plugin-doctor", "summary": "插件四层检测：包结构 → Cordis 契约 → 沙箱冒烟 → 清单校验", "source": "beancookie" },
+        { "id": "omdsh-dev/dsh-plugin-check", "summary": "插件健康检查：清单协议/patch 格式/构建陷阱，零依赖只读", "source": "beancookie" },
+        { "id": "asdf17128/dsh-doctor", "summary": "Profile 体检：patch 缺字段、entry id 不存在、工具重名冲突", "source": "beancookie" },
+        { "id": "Han-1413141/dsh-compat-guardian", "summary": "插件冲突与加载故障检查、隔离恢复、宿主起不来时离线修复", "source": "beancookie" }
+      ]
+    },
+    {
+      "category": "performance",
+      "candidates": [
+        { "id": "PerryLink/dsh-fast", "summary": "只读性能诊断：会话加载耗时、spill 命中、压缩统计、LLM 缓存命中率", "source": "beancookie" },
+        { "id": "Small-tailqwq/dsh-tps", "summary": "TPS 指标插件", "source": "beancookie" },
+        { "id": "disyli/dsh-tool-call-stats", "summary": "进程内工具调用统计：次数、失败次数与平均耗时", "source": "beancookie" }
+      ]
+    },
+    {
+      "category": "skill",
+      "candidates": [
+        { "id": "STARDUSTLC666/dsh-codex-port", "summary": "把 ~/.codex 官方插件族（186+ / 583+ 技能）批量移植为 DSH 技能", "source": "imsai-sh" },
+        { "id": "minivv/dsh-agent-skills", "summary": "在 DSH 中发现和管理 Agent 技能", "source": "imsai-sh" },
+        { "id": "452926826/dsh-at-skill", "summary": "通过 @名称调用技能，并提供编辑器建议", "source": "imsai-sh" },
+        { "id": "FeatherHunter/dsh-chinese-skill-patch", "summary": "让 DSH 原生识别中文技能名，无需重命名", "source": "imsai-sh" }
+      ]
+    }
+  ]
+}
