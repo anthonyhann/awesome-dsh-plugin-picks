@@ -1,8 +1,30 @@
 # awesome-dsh-plugin-picks
 
+**只收真装过的 DSH 插件。** 一份「团队实测制」的精选清单——每一条都能答出谁验的、什么版本。
+
+`28` 条 · 🟢 本机实测 `28` 条 · 覆盖 `12/15` 类 · `26` 条有公开安装源
+
+[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![Code of Conduct](https://img.shields.io/badge/Contributor%20Covenant-2.1-4baaaa.svg)](CODE_OF_CONDUCT.md)
+
 > 本清单独立维护，与 [beancookie/awesome-dsh-plugin](https://github.com/beancookie/awesome-dsh-plugin) 及 `awesome-dsh-plugin` 组织无隶属关系。
 
-**只收真装过的 DSH 插件。** 共 28 条 · 🟢 本机实测 28 条 · 覆盖 12/15 类 · 26 条有公开安装源。
+---
+
+## 为什么还要有这一份
+
+插件生态已经有几个很好的清单，但它们各缺一块：
+
+| 现有项目 | 它的强项 | 它给不了的 |
+|---|---|---|
+| 自动排行榜（抓 topic + 评分） | 覆盖广、更新勤 | 没有人工判断，冷门好东西排不上来 |
+| 全量目录（自动发现 + 静态校验） | 条目最多 | 噪音占绝大多数，没法直接用 |
+| 人工精选 awesome list | 门类清楚 | 个人单点维护，没有「谁真装过」这层 |
+
+这份清单补的正是最后一块：**每一条都有实测背书**。代价是条目少——但少得有底气，比多到没人看完更有用。
+
+## 快速开始
 
 ```sh
 dsh plugin --profile web add <包名>   # 装完重启 DSH 生效
@@ -115,7 +137,7 @@ dsh plugin --profile web add <包名>   # 装完重启 DSH 生效
 空缺不是遗漏。补进来的唯一路径是**装上并实际用过、标 🟢**，不接受只被社区收录就进主表。
 候补池见 [`data/backlog.json`](data/backlog.json)。
 
-## 收录标准
+## 验证状态
 
 | 状态 | 含义 | 门槛 |
 |---|---|---|
@@ -123,11 +145,42 @@ dsh plugin --profile web add <包名>   # 装完重启 DSH 生效
 | 🟡 核过 | 读过源码与 README 确认功能属实 | 记核读日期，install 经语法校验 |
 | ⚪ 社区 | 仅见社区清单 | **只进 backlog，不进本表** |
 
-状态只能升级不能降级；降级须写明原因。
+状态只能升级不能降级；降级须写明原因（上游归档、功能失效等）。
+
+## 数据与项目结构
+
+`data/plugins.json` 是**唯一人工维护的真源**，README 由脚本生成——改数据不改 README，避免每次收录都变成 README 冲突。
+
+```text
+data/plugins.json          收录条目（唯一真源）
+data/backlog.json          ⚪ 候补池，核读通过后再升入主表
+schema/plugin.schema.json  条目数据契约
+scripts/validate.mjs       校验：分类枚举、必填字段、id 唯一、install 语法
+scripts/build-readme.mjs   由 plugins.json 生成本 README
+scripts/categories.mjs     15 分类定义
+.github/workflows/ci.yml   CI：校验 + README 一致性门禁
+```
+
+本地改动后：
+
+```sh
+node scripts/validate.mjs && node scripts/build-readme.mjs
+```
+
+## 参与贡献
+
+- 收录标准、分类边界、字段规范见 [CONTRIBUTING.md](CONTRIBUTING.md)
+- 行为准则见 [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md)
+- 想加插件：先开 Issue，或直接改 `data/plugins.json` 提 PR
+- 发现条目失效/上游归档：开 Issue 说明，我们会降级或移除
 
 ## 免责
 
-收录不代表安全背书。插件是你机器上运行的第三方代码——装之前请看源码、许可与风险声明。
+收录不代表安全背书。插件是你机器上运行的第三方代码——装之前请看源码、许可与风险声明。本项目只做索引，不拥有、不维护任何被收录插件。
+
+## 许可
+
+本清单以 [MIT](LICENSE) 协议发布。被收录插件各自的许可见其上游仓库。
 
 ---
 

@@ -1,0 +1,15 @@
+{
+  "description": "DSH 插件精选清单：只收真装过的。团队实测制，15 分类，README 由数据生成。",
+  "topics": [
+    "dsh",
+    "deepseek-harness",
+    "awesome-list",
+    "plugins",
+    "curated-list",
+    "plugin-marketplace",
+    "cordis"
+  ],
+  "website": "",
+  "has_issues": true,
+  "has_wiki": false
+}
