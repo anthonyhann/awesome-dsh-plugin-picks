@@ -184,6 +184,9 @@ async function boot() {
     $('#s-local').textContent = state.all.filter((p) => p.verified?.status === 'local-run').length;
     $('#s-up').textContent = upN;
     $('#s-cat').textContent = new Set(state.all.map((p) => p.category)).size + '/15';
+    const setN = (id, v) => { const n = document.getElementById(id); if (n) n.textContent = v; };
+    setN('s-inst', state.all.filter((p) => p.install).length);
+    setN('s-lpkg', state.all.filter((p) => !p.install).length);
 
     buildCats();
     render();
