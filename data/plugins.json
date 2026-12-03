@@ -491,7 +491,7 @@
       "verified": {
         "status": "local-run",
         "dshVersion": "0.2.2-rc.5",
-        "pluginVersion": "0.4.5",
+        "pluginVersion": "0.4.6",
         "date": "2026-12-03",
         "note": "本机已装并启用"
       },

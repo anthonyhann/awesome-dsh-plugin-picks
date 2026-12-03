@@ -115,7 +115,7 @@ dsh plugin --profile web add <包名>   # 装完重启 DSH 生效
 
 | 状态 | 插件 | 版本 | 最新 | 一句话 |
 |---|---|---|---|---|
-| 🟢 实测 | [ds-bot](https://github.com/Fei2411/DS-Bot) *（本地包）* | `0.4.5` | — | 长期驻留 Bot 团队：Main Bot、Bot 间消息与群聊 |
+| 🟢 实测 | [ds-bot](https://github.com/Fei2411/DS-Bot) *（本地包）* | `0.4.6` | — | 长期驻留 Bot 团队：Main Bot、Bot 间消息与群聊 |
 | 🟢 实测 | [dsh-agent-teams](https://github.com/NanmiCoder/dsh-agent-teams) | `0.1.32` | `0.1.32` | 多智能体团队协作：队长/成员/带依赖的任务与消息，自然语言驱动，网页端有树状监视 |
 | 🟢 实测 | [dsh-bili-scroll](https://github.com/c1overzz/dsh-bili-scroll) | `2.5.4` | `2.5.4` | 每天替你刷一轮 B 站：读字幕挑出值得的写成日报，值得的就 @ 你 |
 
