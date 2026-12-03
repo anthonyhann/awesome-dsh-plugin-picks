@@ -4,26 +4,25 @@
   "criteria": "首发仅收录本机实测（local-run）插件：用 dsh plugin add 装上并实际启用过，记录 DSH 环境版本、插件版本与核验日期。未实测的社区条目放 data/backlog.json，不进主表。",
   "plugins": [
     {
-      "id": "@nagi-ovo/dsh-visualize",
-      "name": "dsh-visualize",
+      "id": "@changfenhuang/dsh-annotation",
+      "name": "dsh-annotation",
       "category": "ui",
-      "summary": "visualize 工具+配套技能：把交互式 HTML 片段渲染成会话内沙箱卡片",
-      "install": "dsh plugin --profile web add @nagi-ovo/dsh-visualize",
+      "summary": "在 Web 里选中回复正文做批注，回车随消息发出，模型按编号逐条回应",
+      "install": "dsh plugin --profile web add @changfenhuang/dsh-annotation",
       "verified": {
         "status": "local-run",
         "dshVersion": "0.2.2-rc.5",
-        "pluginVersion": "0.1.10",
-        "date": "2026-11-30",
+        "pluginVersion": "1.4.11",
+        "date": "2026-12-03",
         "note": "本机已装并启用"
       },
-      "upstream": "https://github.com/Nagi-ovo/dsh-visualize",
+      "upstream": "https://github.com/omdsh-dev/dsh-annotation",
       "sources": [
-        "beancookie",
         "npm-registry"
       ],
       "tags": [
-        "生成式UI",
-        "沙箱渲染"
+        "批注",
+        "划词"
       ],
       "risk": "low"
     },
@@ -48,6 +47,30 @@
       "tags": [
         "导航",
         "会话跳转"
+      ],
+      "risk": "low"
+    },
+    {
+      "id": "@nagi-ovo/dsh-visualize",
+      "name": "dsh-visualize",
+      "category": "ui",
+      "summary": "visualize 工具+配套技能：把交互式 HTML 片段渲染成会话内沙箱卡片",
+      "install": "dsh plugin --profile web add @nagi-ovo/dsh-visualize",
+      "verified": {
+        "status": "local-run",
+        "dshVersion": "0.2.2-rc.5",
+        "pluginVersion": "0.1.10",
+        "date": "2026-11-30",
+        "note": "本机已装并启用"
+      },
+      "upstream": "https://github.com/Nagi-ovo/dsh-visualize",
+      "sources": [
+        "beancookie",
+        "npm-registry"
+      ],
+      "tags": [
+        "生成式UI",
+        "沙箱渲染"
       ],
       "risk": "low"
     },
@@ -99,53 +122,27 @@
       "risk": "low"
     },
     {
-      "id": "dsh-chat-import",
-      "name": "dsh-chat-import",
+      "id": "dsh-context",
+      "name": "dsh-context",
       "category": "session",
-      "summary": "25+ AI 编程 Agent 聊天记录导入为可续聊会话，支持反向导出",
-      "install": "dsh plugin --profile web add dsh-chat-import",
+      "summary": "上下文透视与管理：dashboard + context 命令，看清上下文由什么构成、怎么变化",
+      "install": "dsh plugin --profile web add dsh-context",
       "verified": {
         "status": "local-run",
         "dshVersion": "0.2.2-rc.5",
-        "pluginVersion": "0.26.7",
-        "date": "2026-11-30",
-        "note": "本机已装但当前禁用（enabled=false）；与社区 Nwflower/dsh-chat-import 描述相近，未确证为同一项目，故不挂上游地址"
+        "pluginVersion": "0.88.0",
+        "date": "2026-12-03",
+        "note": "本机已装并启用"
       },
-      "upstream": "https://github.com/Nwflower/dsh-chat-import",
+      "upstream": "https://github.com/bowenliang123/dsh-context",
       "sources": [
         "npm-registry"
       ],
       "tags": [
-        "会话导入",
-        "迁移",
-        "导出"
-      ],
-      "risk": "medium"
-    },
-    {
-      "id": "dsh-mnemon",
-      "name": "dsh-mnemon",
-      "category": "memory",
-      "summary": "可组合视图式上下文：三层记忆（Runtime/Documents/Memory Spaces）+自进化技能",
-      "install": "dsh plugin --profile web add dsh-mnemon",
-      "verified": {
-        "status": "local-run",
-        "dshVersion": "0.2.2-rc.5",
-        "pluginVersion": "0.5.44",
-        "date": "2026-11-30",
-        "note": "本机已装并启用，含 10 个 row（source/strategy 分层）"
-      },
-      "upstream": "https://github.com/omdsh-dev/dsh-mnemon",
-      "sources": [
-        "beancookie",
-        "npm-registry"
-      ],
-      "tags": [
-        "长期记忆",
         "上下文",
-        "技能"
+        "可观测"
       ],
-      "risk": "medium"
+      "risk": "low"
     },
     {
       "id": "@furongjun1999/dsh-memory",
@@ -156,9 +153,9 @@
       "verified": {
         "status": "local-run",
         "dshVersion": "0.2.2-rc.5",
-        "pluginVersion": "0.11.1",
-        "date": "2026-11-30",
-        "note": "本机已装并启用"
+        "pluginVersion": "0.11.2",
+        "date": "2026-12-03",
+        "note": "本机已装并启用（2026-12-03 复核版本）"
       },
       "upstream": "https://github.com/FuRongJun-1999/dsh-memory",
       "sources": [
@@ -172,26 +169,27 @@
       "risk": "medium"
     },
     {
-      "id": "@zseven-w/dsh-ios",
-      "name": "dsh-ios",
-      "category": "dev",
-      "summary": "iOS 模拟器实时流：构建安装启动，截图/日志/点按都在会话内",
-      "install": "dsh plugin --profile web add @zseven-w/dsh-ios",
+      "id": "dsh-mnemon",
+      "name": "dsh-mnemon",
+      "category": "memory",
+      "summary": "可组合视图式上下文：三层记忆（Runtime/Documents/Memory Spaces）+自进化技能",
+      "install": "dsh plugin --profile web add dsh-mnemon",
       "verified": {
         "status": "local-run",
         "dshVersion": "0.2.2-rc.5",
-        "pluginVersion": "0.1.0-rc.10",
-        "date": "2026-11-30",
-        "note": "本机已装并启用"
+        "pluginVersion": "0.5.57",
+        "date": "2026-12-03",
+        "note": "本机已装并启用（2026-12-03 复核版本）"
       },
-      "upstream": "https://github.com/ZSeven-W/dsh-ios",
+      "upstream": "https://github.com/omdsh-dev/dsh-mnemon",
       "sources": [
+        "beancookie",
         "npm-registry"
       ],
       "tags": [
-        "iOS",
-        "模拟器",
-        "移动开发"
+        "长期记忆",
+        "上下文",
+        "技能"
       ],
       "risk": "medium"
     },
@@ -218,6 +216,29 @@
         "移动开发"
       ],
       "risk": "medium"
+    },
+    {
+      "id": "dsh-ego-browser",
+      "name": "dsh-ego-browser",
+      "category": "dev",
+      "summary": "Agent 浏览器：把浏览器自动化封装成 34 个结构化工具，内置 ego-lite 运行时与实时观察窗",
+      "install": "dsh plugin --profile web add dsh-ego-browser",
+      "verified": {
+        "status": "local-run",
+        "dshVersion": "0.2.2-rc.5",
+        "pluginVersion": "0.15.3",
+        "date": "2026-12-03",
+        "note": "本机已装并启用"
+      },
+      "upstream": "https://github.com/omdsh-dev/dsh-ego-browser",
+      "sources": [
+        "npm-registry"
+      ],
+      "tags": [
+        "浏览器自动化",
+        "观察窗"
+      ],
+      "risk": "low"
     },
     {
       "id": "@zhz8888/dsh-ios-simulator-helper",
@@ -264,31 +285,6 @@
         "子代理",
         "委派",
         "pi-dev"
-      ],
-      "risk": "medium"
-    },
-    {
-      "id": "@zseven-w/dsh-openpencil",
-      "name": "dsh-openpencil",
-      "category": "design",
-      "summary": ".op 设计稿无头渲染、只读画布预览与受管编辑器",
-      "install": "dsh plugin --profile web add @zseven-w/dsh-openpencil",
-      "verified": {
-        "status": "local-run",
-        "dshVersion": "0.2.2-rc.5",
-        "pluginVersion": "0.1.0-rc.13",
-        "date": "2026-11-30",
-        "note": "本机已装并启用"
-      },
-      "upstream": "https://github.com/ZSeven-W/dsh-openpencil",
-      "sources": [
-        "beancookie",
-        "npm-registry"
-      ],
-      "tags": [
-        "设计稿",
-        "画布",
-        "编辑器"
       ],
       "risk": "medium"
     },
@@ -342,76 +338,52 @@
       "risk": "medium"
     },
     {
-      "id": "dsh-free-search",
-      "name": "dsh-free-search",
-      "category": "tools",
-      "summary": "27 引擎免费搜索：智能路由+中英语言池+平台搜索+域黑名单",
-      "install": "dsh plugin --profile web add dsh-free-search",
+      "id": "@zseven-w/dsh-openpencil",
+      "name": "dsh-openpencil",
+      "category": "design",
+      "summary": ".op 设计稿无头渲染、只读画布预览与受管编辑器",
+      "install": "dsh plugin --profile web add @zseven-w/dsh-openpencil",
       "verified": {
         "status": "local-run",
         "dshVersion": "0.2.2-rc.5",
-        "pluginVersion": "0.9.17",
+        "pluginVersion": "0.1.0-rc.13",
         "date": "2026-11-30",
         "note": "本机已装并启用"
       },
-      "upstream": "https://github.com/DDDMUC/dsh-free-search",
+      "upstream": "https://github.com/ZSeven-W/dsh-openpencil",
+      "sources": [
+        "beancookie",
+        "npm-registry"
+      ],
+      "tags": [
+        "设计稿",
+        "画布",
+        "编辑器"
+      ],
+      "risk": "medium"
+    },
+    {
+      "id": "@anysearch/anysearch-dsh",
+      "name": "anysearch-dsh",
+      "category": "tools",
+      "summary": "AnySearch 的搜索/抓取 provider 与进阶工具，接进 DSH 的 web 能力层",
+      "install": "dsh plugin --profile web add @anysearch/anysearch-dsh",
+      "verified": {
+        "status": "local-run",
+        "dshVersion": "0.2.2-rc.5",
+        "pluginVersion": "0.1.8",
+        "date": "2026-12-03",
+        "note": "本机已装并启用"
+      },
+      "upstream": "https://github.com/anysearch-team/anysearch-dsh",
       "sources": [
         "npm-registry"
       ],
       "tags": [
         "搜索",
-        "多引擎",
-        "路由"
+        "多引擎"
       ],
-      "risk": "medium"
-    },
-    {
-      "id": "dsh-see-now",
-      "name": "dsh-see-now",
-      "category": "tools",
-      "summary": "实时看屏幕/摄像头：按画面变化挑帧，只把变了的几帧拼成一张图",
-      "install": "dsh plugin --profile web add dsh-see-now",
-      "verified": {
-        "status": "local-run",
-        "dshVersion": "0.2.2-rc.5",
-        "pluginVersion": "0.2.2",
-        "date": "2026-11-30",
-        "note": "本机已装并启用；读屏能力，含隐私面"
-      },
-      "upstream": "https://github.com/SAOS-3624/dsh-see-now",
-      "sources": [
-        "npm-registry"
-      ],
-      "tags": [
-        "视觉输入",
-        "读屏",
-        "摄像头"
-      ],
-      "risk": "medium",
-      "riskNote": "会持续捕获屏幕或摄像头画面，属于敏感数据采集，按需开启"
-    },
-    {
-      "id": "safer-dsh-market",
-      "name": "safer-dsh-market",
-      "category": "source",
-      "summary": "第三方插件市场，走官方插件管理器安装，并对已装插件做 AI 安全审查",
-      "install": "dsh plugin --profile web add safer-dsh-market",
-      "verified": {
-        "status": "local-run",
-        "dshVersion": "0.2.2-rc.5",
-        "pluginVersion": "0.10.1",
-        "date": "2026-11-30",
-        "note": "本机已装并启用"
-      },
-      "upstream": "https://github.com/bruc3van/safer-dsh-market",
-      "sources": [
-        "npm-registry"
-      ],
-      "tags": [
-        "插件市场",
-        "安全审查"
-      ],
-      "risk": "medium"
+      "risk": "low"
     },
     {
       "id": "@dfy-plugins/dsh-bundle",
@@ -439,6 +411,78 @@
       "risk": "medium"
     },
     {
+      "id": "dsh-free-search",
+      "name": "dsh-free-search",
+      "category": "tools",
+      "summary": "27 引擎免费搜索：智能路由+中英语言池+平台搜索+域黑名单",
+      "install": "dsh plugin --profile web add dsh-free-search",
+      "verified": {
+        "status": "local-run",
+        "dshVersion": "0.2.2-rc.5",
+        "pluginVersion": "0.9.17",
+        "date": "2026-11-30",
+        "note": "本机已装并启用"
+      },
+      "upstream": "https://github.com/DDDMUC/dsh-free-search",
+      "sources": [
+        "npm-registry"
+      ],
+      "tags": [
+        "搜索",
+        "多引擎",
+        "路由"
+      ],
+      "risk": "medium"
+    },
+    {
+      "id": "dsh-ops",
+      "name": "dsh-ops",
+      "category": "tools",
+      "summary": "跨平台原生文件与 PTC 工具集（Windows/Linux/macOS），含 Windows 侧的 Bash/PowerShell 集成",
+      "install": "dsh plugin --profile web add dsh-ops",
+      "verified": {
+        "status": "local-run",
+        "dshVersion": "0.2.2-rc.5",
+        "pluginVersion": "0.5.7",
+        "date": "2026-12-03",
+        "note": "本机已装并启用"
+      },
+      "upstream": "https://github.com/T-Auto/dsh-ops",
+      "sources": [
+        "npm-registry"
+      ],
+      "tags": [
+        "跨平台",
+        "文件工具"
+      ],
+      "risk": "low"
+    },
+    {
+      "id": "dsh-see-now",
+      "name": "dsh-see-now",
+      "category": "tools",
+      "summary": "实时看屏幕/摄像头：按画面变化挑帧，只把变了的几帧拼成一张图",
+      "install": "dsh plugin --profile web add dsh-see-now",
+      "verified": {
+        "status": "local-run",
+        "dshVersion": "0.2.2-rc.5",
+        "pluginVersion": "0.2.9",
+        "date": "2026-12-03",
+        "note": "本机已装并启用（2026-12-03 复核版本）"
+      },
+      "upstream": "https://github.com/SAOS-3624/dsh-see-now",
+      "sources": [
+        "npm-registry"
+      ],
+      "tags": [
+        "视觉输入",
+        "读屏",
+        "摄像头"
+      ],
+      "risk": "medium",
+      "riskNote": "会持续捕获屏幕或摄像头画面，属于敏感数据采集，按需开启"
+    },
+    {
       "id": "ds-bot",
       "name": "ds-bot",
       "category": "workflow",
@@ -463,49 +507,48 @@
       "risk": "medium"
     },
     {
-      "id": "dsh-client-auto-continue",
-      "name": "dsh-client-auto-continue",
+      "id": "@nanmicoder/dsh-agent-teams",
+      "name": "dsh-agent-teams",
       "category": "workflow",
-      "summary": "断会话自动续跑，可选自主循环",
-      "install": "dsh plugin --profile web add dsh-client-auto-continue",
+      "summary": "多智能体团队协作：队长/成员/带依赖的任务与消息，自然语言驱动，网页端有树状监视",
+      "install": "dsh plugin --profile web add @nanmicoder/dsh-agent-teams",
       "verified": {
         "status": "local-run",
         "dshVersion": "0.2.2-rc.5",
-        "pluginVersion": "0.20.0",
-        "date": "2026-11-30",
+        "pluginVersion": "0.1.31",
+        "date": "2026-12-03",
         "note": "本机已装并启用"
       },
-      "upstream": "https://github.com/HsiangNianian/dsh-auto-continue",
+      "upstream": "https://github.com/NanmiCoder/dsh-agent-teams",
       "sources": [
         "npm-registry"
       ],
       "tags": [
-        "自动化",
-        "续跑",
-        "循环"
+        "多智能体",
+        "团队协作"
       ],
-      "risk": "medium"
+      "risk": "low"
     },
     {
-      "id": "dsh-notification",
-      "name": "dsh-notification",
-      "category": "notify",
-      "summary": "回合完成/出错/待审批的桌面与 webhook 通知",
-      "install": "dsh plugin --profile web add dsh-notification",
+      "id": "dsh-bili-scroll",
+      "name": "dsh-bili-scroll",
+      "category": "workflow",
+      "summary": "每天替你刷一轮 B 站：读字幕挑出值得的写成日报，值得的就 @ 你",
+      "install": "dsh plugin --profile web add dsh-bili-scroll",
       "verified": {
         "status": "local-run",
         "dshVersion": "0.2.2-rc.5",
-        "pluginVersion": "0.1.2",
-        "date": "2026-11-30",
-        "note": "本机已装并启用；同名社区项目另有 omdsh-dev/dsh-notification，未确证为同一实现，故不挂上游"
+        "pluginVersion": "2.5.3",
+        "date": "2026-12-03",
+        "note": "本机已装并启用"
       },
-      "upstream": "https://github.com/nishit130/dsh-notification",
+      "upstream": "https://github.com/c1overzz/dsh-bili-scroll",
       "sources": [
         "npm-registry"
       ],
       "tags": [
-        "通知",
-        "webhook"
+        "日报",
+        "内容筛选"
       ],
       "risk": "low"
     },
@@ -518,9 +561,9 @@
       "verified": {
         "status": "local-run",
         "dshVersion": "0.2.2-rc.5",
-        "pluginVersion": "5.7.0",
-        "date": "2026-11-30",
-        "note": "本机已装并启用，版本 5.7.0"
+        "pluginVersion": "5.10.0",
+        "date": "2026-12-03",
+        "note": "本机已装并启用（2026-12-03 复核版本）"
       },
       "upstream": "https://github.com/xmanrui/dsh-im",
       "sources": [
@@ -534,28 +577,27 @@
       "risk": "medium"
     },
     {
-      "id": "dsh-our-free-model",
-      "name": "dsh-our-free-model",
-      "category": "model",
-      "summary": "免登录免 Key 用前沿模型，10 个账号渠道+本地 OpenAI 网关+积分看板",
-      "install": null,
+      "id": "dsh-notification",
+      "name": "dsh-notification",
+      "category": "notify",
+      "summary": "回合完成/出错/待审批的桌面与 webhook 通知",
+      "install": "dsh plugin --profile web add dsh-notification",
       "verified": {
         "status": "local-run",
         "dshVersion": "0.2.2-rc.5",
-        "pluginVersion": "2.7.2",
-        "date": "2026-11-30",
-        "note": "本机以 link: 本地路径安装；上游仓库见 upstream（如未发布 npm 包需自行 clone 构建）"
+        "pluginVersion": "0.2.0",
+        "date": "2026-12-03",
+        "note": "本机已装并启用（2026-12-03 复核版本）"
       },
-      "upstream": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
+      "upstream": "https://github.com/nishit130/dsh-notification",
       "sources": [
         "npm-registry"
       ],
       "tags": [
-        "模型接入",
-        "免费额度",
-        "网关"
+        "通知",
+        "webhook"
       ],
-      "risk": "medium"
+      "risk": "low"
     },
     {
       "id": "dsh-connect-workbuddy",
@@ -590,9 +632,9 @@
       "verified": {
         "status": "local-run",
         "dshVersion": "0.2.2-rc.5",
-        "pluginVersion": "1.7.0",
-        "date": "2026-11-30",
-        "note": "本机已装并启用；与社区 lcestou/dsh-oh-my-claude 描述高度一致，上游对应关系属推断，未逐字确证"
+        "pluginVersion": "1.7.1",
+        "date": "2026-12-03",
+        "note": "本机已装并启用（2026-12-03 复核版本）"
       },
       "upstream": "https://github.com/lcestou/dsh-oh-my-claude",
       "sources": [
@@ -607,6 +649,30 @@
       "risk": "medium"
     },
     {
+      "id": "dsh-our-free-model",
+      "name": "dsh-our-free-model",
+      "category": "model",
+      "summary": "免登录免 Key 用前沿模型，10 个账号渠道+本地 OpenAI 网关+积分看板",
+      "install": null,
+      "verified": {
+        "status": "local-run",
+        "dshVersion": "0.2.2-rc.5",
+        "pluginVersion": "2.7.2",
+        "date": "2026-11-30",
+        "note": "本机以 link: 本地路径安装；上游仓库见 upstream（如未发布 npm 包需自行 clone 构建）"
+      },
+      "upstream": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
+      "sources": [
+        "npm-registry"
+      ],
+      "tags": [
+        "模型接入",
+        "免费额度",
+        "网关"
+      ],
+      "risk": "medium"
+    },
+    {
       "id": "@liustack/modlens",
       "name": "modlens",
       "category": "model",
@@ -615,9 +681,9 @@
       "verified": {
         "status": "local-run",
         "dshVersion": "0.2.2-rc.5",
-        "pluginVersion": "3.27.2",
-        "date": "2026-11-30",
-        "note": "本机已装并启用；需本机有可用 modlens 引擎"
+        "pluginVersion": "3.27.6",
+        "date": "2026-12-03",
+        "note": "本机已装并启用（2026-12-03 复核版本）"
       },
       "upstream": "https://github.com/liustack/modlens",
       "sources": [
@@ -639,9 +705,9 @@
       "verified": {
         "status": "local-run",
         "dshVersion": "0.2.2-rc.5",
-        "pluginVersion": "2.12.0",
-        "date": "2026-11-30",
-        "note": "本机已装并启用"
+        "pluginVersion": "2.13.2",
+        "date": "2026-12-03",
+        "note": "本机已装并启用（2026-12-03 复核版本）"
       },
       "upstream": "https://github.com/shaobeichen/dsh-pocket",
       "sources": [

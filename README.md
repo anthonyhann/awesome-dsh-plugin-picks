@@ -4,7 +4,7 @@
 
 **只收真装过的 DSH 插件。** 一份「团队实测制」的精选清单——每一条都能答出谁验的、什么版本。
 
-`28` 条 · 🟢 本机实测 `28` 条 · 覆盖 `12/15` 类 · `26` 条有公开安装源 · `17` 条有新版
+`31` 条 · 🟢 本机实测 `31` 条 · 覆盖 `11/15` 类 · `29` 条有公开安装源 · `9` 条有新版
 
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
@@ -38,22 +38,21 @@ dsh plugin --profile web add <包名>   # 装完重启 DSH 生效
 
 | 分类 | 条目 | 实测 | 有新版 |
 |---|---:|---:|---:|
-| [UI](#ui) | 3 | 3 | — |
+| [UI](#ui) | 4 | 4 | — |
 | [主题](#theme) | 1 | 1 | — |
-| [会话](#session) | 1 | 1 | 1 |
+| [会话](#session) | 1 | 1 | — |
 | [记忆](#memory) | 2 | 2 | 2 |
-| [开发](#dev) | 4 | 4 | 2 |
+| [开发](#dev) | 4 | 4 | 1 |
 | [设计](#design) | 3 | 3 | 2 |
-| [工具](#tools) | 3 | 3 | 2 |
-| [工作流](#workflow) | 2 | 2 | 1 |
-| [通知](#notify) | 2 | 2 | 2 |
-| [模型接入](#model) | 4 | 4 | 3 |
-| [开发运行时](#runtime) | 2 | 2 | 1 |
-| [插件源](#source) | 1 | 1 | 1 |
+| [工具](#tools) | 5 | 5 | 1 |
+| [工作流](#workflow) | 3 | 3 | — |
+| [通知](#notify) | 2 | 2 | 1 |
+| [模型接入](#model) | 4 | 4 | 2 |
+| [开发运行时](#runtime) | 2 | 2 | — |
 
 ## 目录
 
-[UI](#ui) · [主题](#theme) · [会话](#session) · [记忆](#memory) · [开发](#dev) · [设计](#design) · [工具](#tools) · [工作流](#workflow) · [通知](#notify) · [模型接入](#model) · [开发运行时](#runtime) · [插件源](#source)
+[UI](#ui) · [主题](#theme) · [会话](#session) · [记忆](#memory) · [开发](#dev) · [设计](#design) · [工具](#tools) · [工作流](#workflow) · [通知](#notify) · [模型接入](#model) · [开发运行时](#runtime)
 
 ## 分类
 
@@ -61,6 +60,7 @@ dsh plugin --profile web add <包名>   # 装完重启 DSH 生效
 
 | 状态 | 插件 | 版本 | 最新 | 一句话 |
 |---|---|---|---|---|
+| 🟢 实测 | [dsh-annotation](https://github.com/omdsh-dev/dsh-annotation) | `1.4.11` | — | 在 Web 里选中回复正文做批注，回车随消息发出，模型按编号逐条回应 |
 | 🟢 实测 | [dsh-navbar](https://github.com/vlln/dsh-navbar) | `0.4.0` | `0.4.0` | 对话节点导航条：右缘节点串快速跳转到任意 user 消息 |
 | 🟢 实测 | [dsh-visualize](https://github.com/Nagi-ovo/dsh-visualize) | `0.1.10` | `0.1.10` | visualize 工具+配套技能：把交互式 HTML 片段渲染成会话内沙箱卡片 |
 | 🟢 实测 | [dsh-whale-widget](https://github.com/MeteorNOX/DeepSeek-Balance-Whale-Widget) | `0.4.2` | `0.4.2` | 余额小鲸鱼挂件：余额/今日已用/峰谷定价，可自定义角色动图与音效 |
@@ -75,21 +75,21 @@ dsh plugin --profile web add <包名>   # 装完重启 DSH 生效
 
 | 状态 | 插件 | 版本 | 最新 | 一句话 |
 |---|---|---|---|---|
-| 🟢 实测 | [dsh-chat-import](https://github.com/Nwflower/dsh-chat-import) | `0.26.7` | `0.26.9` ⬆ | 25+ AI 编程 Agent 聊天记录导入为可续聊会话，支持反向导出 |
+| 🟢 实测 | [dsh-context](https://github.com/bowenliang123/dsh-context) | `0.88.0` | — | 上下文透视与管理：dashboard + context 命令，看清上下文由什么构成、怎么变化 |
 
 ### 记忆
 
 | 状态 | 插件 | 版本 | 最新 | 一句话 |
 |---|---|---|---|---|
-| 🟢 实测 | [dsh-memory（灵枢）](https://github.com/FuRongJun-1999/dsh-memory) | `0.11.1` | `0.11.3` ⬆ | 灵枢：长期记忆/知识飞轮/递归反思，对话自动沉淀为 md 认知图 |
-| 🟢 实测 | [dsh-mnemon](https://github.com/omdsh-dev/dsh-mnemon) | `0.5.44` | `0.5.59` ⬆ | 可组合视图式上下文：三层记忆（Runtime/Documents/Memory Spaces）+自进化技能 |
+| 🟢 实测 | [dsh-memory（灵枢）](https://github.com/FuRongJun-1999/dsh-memory) | `0.11.2` | `0.11.3` ⬆ | 灵枢：长期记忆/知识飞轮/递归反思，对话自动沉淀为 md 认知图 |
+| 🟢 实测 | [dsh-mnemon](https://github.com/omdsh-dev/dsh-mnemon) | `0.5.57` | `0.5.59` ⬆ | 可组合视图式上下文：三层记忆（Runtime/Documents/Memory Spaces）+自进化技能 |
 
 ### 开发
 
 | 状态 | 插件 | 版本 | 最新 | 一句话 |
 |---|---|---|---|---|
 | 🟢 实测 | [dsh-android](https://github.com/ZSeven-W/dsh-android) | `0.1.0-rc.12` | `0.1.0-rc.13` ⬆ | Android 模拟器与 USB 真机：纯 adb 驱动，实时流+点按+文字输入 |
-| 🟢 实测 | [dsh-ios](https://github.com/ZSeven-W/dsh-ios) | `0.1.0-rc.10` | `0.1.0-rc.12` ⬆ | iOS 模拟器实时流：构建安装启动，截图/日志/点按都在会话内 |
+| 🟢 实测 | [dsh-ego-browser](https://github.com/omdsh-dev/dsh-ego-browser) | `0.15.3` | — | Agent 浏览器：把浏览器自动化封装成 34 个结构化工具，内置 ego-lite 运行时与实时观察窗 |
 | 🟢 实测 | [dsh-ios-simulator-helper](https://github.com/zhz8888/dsh-ios-simulator-helper) | `1.3.2` | `1.3.2` | Xcode 项目发现与脚手架、模拟器启停装卸、截图日志与 idb UI 自动化 |
 | 🟢 实测 | [dsh-pi-subagent](https://github.com/A1311981684/dsh-pi-subagent) | `0.2.5` | `0.2.5` | 把 pi-dev 当子代理：每次委派一个子进程并投影成可查的 DSH 子会话 |
 
@@ -105,79 +105,69 @@ dsh plugin --profile web add <包名>   # 装完重启 DSH 生效
 
 | 状态 | 插件 | 版本 | 最新 | 一句话 |
 |---|---|---|---|---|
+| 🟢 实测 | [anysearch-dsh](https://github.com/anysearch-team/anysearch-dsh) | `0.1.8` | — | AnySearch 的搜索/抓取 provider 与进阶工具，接进 DSH 的 web 能力层 |
 | 🟢 实测 | [dsh-bundle (dfy)](https://github.com/xiaoxiao44443/dfy-dsh-plugins) | `0.1.4` | `0.1.4` | 八合一套装：壁纸/外观/归档管理/媒体块/生图/可视化/任务守卫/Codex 桥 |
 | 🟢 实测 | [dsh-free-search](https://github.com/DDDMUC/dsh-free-search) | `0.9.17` | `0.9.96` ⬆ | 27 引擎免费搜索：智能路由+中英语言池+平台搜索+域黑名单 |
-| 🟢 实测 | [dsh-see-now](https://github.com/SAOS-3624/dsh-see-now) | `0.2.2` | `0.2.9` ⬆ | 实时看屏幕/摄像头：按画面变化挑帧，只把变了的几帧拼成一张图 |
+| 🟢 实测 | [dsh-ops](https://github.com/T-Auto/dsh-ops) | `0.5.7` | — | 跨平台原生文件与 PTC 工具集（Windows/Linux/macOS），含 Windows 侧的 Bash/PowerShell 集成 |
+| 🟢 实测 | [dsh-see-now](https://github.com/SAOS-3624/dsh-see-now) | `0.2.9` | `0.2.9` | 实时看屏幕/摄像头：按画面变化挑帧，只把变了的几帧拼成一张图 |
 
 ### 工作流
 
 | 状态 | 插件 | 版本 | 最新 | 一句话 |
 |---|---|---|---|---|
 | 🟢 实测 | [ds-bot](https://github.com/Fei2411/DS-Bot) *（本地包）* | `0.3.10` | — | 长期驻留 Bot 团队：Main Bot、Bot 间消息与群聊 |
-| 🟢 实测 | [dsh-client-auto-continue](https://github.com/HsiangNianian/dsh-auto-continue) | `0.20.0` | `0.22.0` ⬆ | 断会话自动续跑，可选自主循环 |
+| 🟢 实测 | [dsh-agent-teams](https://github.com/NanmiCoder/dsh-agent-teams) | `0.1.31` | — | 多智能体团队协作：队长/成员/带依赖的任务与消息，自然语言驱动，网页端有树状监视 |
+| 🟢 实测 | [dsh-bili-scroll](https://github.com/c1overzz/dsh-bili-scroll) | `2.5.3` | — | 每天替你刷一轮 B 站：读字幕挑出值得的写成日报，值得的就 @ 你 |
 
 ### 通知
 
 | 状态 | 插件 | 版本 | 最新 | 一句话 |
 |---|---|---|---|---|
-| 🟢 实测 | [dsh-im](https://github.com/xmanrui/dsh-im) | `5.7.0` | `5.11.0` ⬆ | 十通道 IM 桥：微信/飞书/企微/钉钉/QQ/TG/WhatsApp/Slack/Discord/Matrix |
-| 🟢 实测 | [dsh-notification](https://github.com/nishit130/dsh-notification) | `0.1.2` | `0.2.0` ⬆ | 回合完成/出错/待审批的桌面与 webhook 通知 |
+| 🟢 实测 | [dsh-im](https://github.com/xmanrui/dsh-im) | `5.10.0` | `5.11.0` ⬆ | 十通道 IM 桥：微信/飞书/企微/钉钉/QQ/TG/WhatsApp/Slack/Discord/Matrix |
+| 🟢 实测 | [dsh-notification](https://github.com/nishit130/dsh-notification) | `0.2.0` | `0.2.0` | 回合完成/出错/待审批的桌面与 webhook 通知 |
 
 ### 模型接入
 
 | 状态 | 插件 | 版本 | 最新 | 一句话 |
 |---|---|---|---|---|
 | 🟢 实测 | [dsh-connect-workbuddy](https://github.com/dingminhua/dsh-connect-workbuddy) | `5.17.0` | `5.36.1` ⬆ | 接入本机 WorkBuddy 模型（国内+国际），积分倍率自动读取、账号池换号 |
-| 🟢 实测 | [dsh-oh-my-claude](https://github.com/lcestou/dsh-oh-my-claude) | `1.7.0` | `1.7.2` ⬆ | 已登录 Claude Code CLI 变 provider：实时模型/会话恢复/审批/远程 SSH |
+| 🟢 实测 | [dsh-oh-my-claude](https://github.com/lcestou/dsh-oh-my-claude) | `1.7.1` | `1.7.2` ⬆ | 已登录 Claude Code CLI 变 provider：实时模型/会话恢复/审批/远程 SSH |
 | 🟢 实测 | [dsh-our-free-model](https://github.com/Ebony-Vinyl/dsh-our-free-model) *（本地包）* | `2.7.2` | — | 免登录免 Key 用前沿模型，10 个账号渠道+本地 OpenAI 网关+积分看板 |
-| 🟢 实测 | [modlens](https://github.com/liustack/modlens) | `3.27.2` | `3.27.6` ⬆ | 给纯文本模型接视觉：经 Antigravity CLI 读图与看屏 |
+| 🟢 实测 | [modlens](https://github.com/liustack/modlens) | `3.27.6` | `3.27.6` | 给纯文本模型接视觉：经 Antigravity CLI 读图与看屏 |
 
 ### 开发运行时
 
 | 状态 | 插件 | 版本 | 最新 | 一句话 |
 |---|---|---|---|---|
-| 🟢 实测 | [dsh-pocket](https://github.com/shaobeichen/dsh-pocket) | `2.12.0` | `2.13.2` ⬆ | 手机扫码同步访问电脑 DSH：局域网+公网，实时同屏 |
+| 🟢 实测 | [dsh-pocket](https://github.com/shaobeichen/dsh-pocket) | `2.13.2` | `2.13.2` | 手机扫码同步访问电脑 DSH：局域网+公网，实时同屏 |
 | 🟢 实测 | [dsh-purge-community](https://github.com/kingcharleslzy-ai/dsh-purge) | `1.7.14` | — | 状态自检+提示词与规则管理+本机备份回滚，含 88 patch 指令清洗与红队子插件 |
-
-### 插件源
-
-| 状态 | 插件 | 版本 | 最新 | 一句话 |
-|---|---|---|---|---|
-| 🟢 实测 | [safer-dsh-market](https://github.com/bruc3van/safer-dsh-market) | `0.10.1` | `0.13.0` ⬆ | 第三方插件市场，走官方插件管理器安装，并对已装插件做 AI 安全审查 |
 
 ## 该升级了
 
-以下 17 条本机实测版本落后于 npm 最新版（数据每日自动同步）：
+以下 9 条本机实测版本落后于 npm 最新版（数据每日自动同步）：
 
 | 插件 | 本机实测 | npm 最新 |
 |---|---|---|
 | [dsh-android](https://github.com/ZSeven-W/dsh-android) | `0.1.0-rc.12` | `0.1.0-rc.13` |
-| [dsh-chat-import](https://github.com/Nwflower/dsh-chat-import) | `0.26.7` | `0.26.9` |
-| [dsh-client-auto-continue](https://github.com/HsiangNianian/dsh-auto-continue) | `0.20.0` | `0.22.0` |
 | [dsh-connect-workbuddy](https://github.com/dingminhua/dsh-connect-workbuddy) | `5.17.0` | `5.36.1` |
 | [dsh-free-search](https://github.com/DDDMUC/dsh-free-search) | `0.9.17` | `0.9.96` |
-| [dsh-im](https://github.com/xmanrui/dsh-im) | `5.7.0` | `5.11.0` |
+| [dsh-im](https://github.com/xmanrui/dsh-im) | `5.10.0` | `5.11.0` |
 | [dsh-image-gen](https://github.com/shanliuling/dsh-image-gen) | `0.9.3` | `0.12.5` |
-| [dsh-ios](https://github.com/ZSeven-W/dsh-ios) | `0.1.0-rc.10` | `0.1.0-rc.12` |
-| [dsh-memory（灵枢）](https://github.com/FuRongJun-1999/dsh-memory) | `0.11.1` | `0.11.3` |
-| [dsh-mnemon](https://github.com/omdsh-dev/dsh-mnemon) | `0.5.44` | `0.5.59` |
-| [dsh-notification](https://github.com/nishit130/dsh-notification) | `0.1.2` | `0.2.0` |
-| [dsh-oh-my-claude](https://github.com/lcestou/dsh-oh-my-claude) | `1.7.0` | `1.7.2` |
+| [dsh-memory（灵枢）](https://github.com/FuRongJun-1999/dsh-memory) | `0.11.2` | `0.11.3` |
+| [dsh-mnemon](https://github.com/omdsh-dev/dsh-mnemon) | `0.5.57` | `0.5.59` |
+| [dsh-oh-my-claude](https://github.com/lcestou/dsh-oh-my-claude) | `1.7.1` | `1.7.2` |
 | [dsh-openpencil](https://github.com/ZSeven-W/dsh-openpencil) | `0.1.0-rc.13` | `0.1.0-rc.16` |
-| [dsh-pocket](https://github.com/shaobeichen/dsh-pocket) | `2.12.0` | `2.13.2` |
-| [dsh-see-now](https://github.com/SAOS-3624/dsh-see-now) | `0.2.2` | `0.2.9` |
-| [modlens](https://github.com/liustack/modlens) | `3.27.2` | `3.27.6` |
-| [safer-dsh-market](https://github.com/bruc3van/safer-dsh-market) | `0.10.1` | `0.13.0` |
 
 清单记的是**我们实际跑过的版本**，不是最新版——这是它的立身之本。但版本落后会带来已知 bug 与缺失特性，所以单独列出来供升级决策。
 
 ## 分类全集与空缺
 
-本清单按 15 类组织。当前空缺 3 类，暂无实测条目：
+本清单按 15 类组织。当前空缺 4 类，暂无实测条目：
 
 - 测试（`test`）
 - 性能（`perf`）
 - 技能（`skill`）
+- 插件源（`source`）
 
 空缺不是遗漏。补进来的唯一路径是**装上并实际用过、标 🟢**，不接受只被社区收录就进主表。
 候补池见 [`data/backlog.json`](data/backlog.json)。
