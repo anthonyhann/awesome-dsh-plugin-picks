@@ -36,7 +36,7 @@
         "status": "local-run",
         "dshVersion": "0.2.2-rc.5",
         "pluginVersion": "0.4.0",
-        "date": "2026-11-30",
+        "date": "2026-12-03",
         "note": "本机已装并启用"
       },
       "upstream": "https://github.com/vlln/dsh-navbar",
@@ -60,7 +60,7 @@
         "status": "local-run",
         "dshVersion": "0.2.2-rc.5",
         "pluginVersion": "0.1.10",
-        "date": "2026-11-30",
+        "date": "2026-12-03",
         "note": "本机已装并启用"
       },
       "upstream": "https://github.com/Nagi-ovo/dsh-visualize",
@@ -84,7 +84,7 @@
         "status": "local-run",
         "dshVersion": "0.2.2-rc.5",
         "pluginVersion": "0.4.2",
-        "date": "2026-11-30",
+        "date": "2026-12-03",
         "note": "本机已装并启用"
       },
       "upstream": "https://github.com/MeteorNOX/DeepSeek-Balance-Whale-Widget",
@@ -108,8 +108,8 @@
         "status": "local-run",
         "dshVersion": "0.2.2-rc.5",
         "pluginVersion": "0.3.3",
-        "date": "2026-11-30",
-        "note": "本机已装并启用；安装源为 github: 规格"
+        "date": "2026-12-03",
+        "note": "本机已装并启用"
       },
       "upstream": "https://github.com/cshengyi023-collab/dsh-deepsea-echo",
       "sources": [
@@ -132,7 +132,7 @@
         "dshVersion": "0.2.2-rc.5",
         "pluginVersion": "0.90.1",
         "date": "2026-12-03",
-        "note": "本机已装；2026-12-03 升级到该版本，待重启加载验证"
+        "note": "本机已装并启用"
       },
       "upstream": "https://github.com/bowenliang123/dsh-context",
       "sources": [
@@ -155,7 +155,7 @@
         "dshVersion": "0.2.2-rc.5",
         "pluginVersion": "0.11.3",
         "date": "2026-12-03",
-        "note": "本机已装；2026-12-03 升级到该版本，待重启加载验证"
+        "note": "本机已装并启用"
       },
       "upstream": "https://github.com/FuRongJun-1999/dsh-memory",
       "sources": [
@@ -179,7 +179,7 @@
         "dshVersion": "0.2.2-rc.5",
         "pluginVersion": "0.5.59",
         "date": "2026-12-03",
-        "note": "本机已装；2026-12-03 升级到该版本，待重启加载验证"
+        "note": "本机已装并启用"
       },
       "upstream": "https://github.com/omdsh-dev/dsh-mnemon",
       "sources": [
@@ -204,7 +204,7 @@
         "dshVersion": "0.2.2-rc.5",
         "pluginVersion": "0.1.0-rc.13",
         "date": "2026-12-03",
-        "note": "本机已装；2026-12-03 升级到该版本，待重启加载验证"
+        "note": "本机已装并启用"
       },
       "upstream": "https://github.com/ZSeven-W/dsh-android",
       "sources": [
@@ -250,8 +250,8 @@
         "status": "local-run",
         "dshVersion": "0.2.2-rc.5",
         "pluginVersion": "1.3.2",
-        "date": "2026-11-30",
-        "note": "本机已装并启用；macOS 限定"
+        "date": "2026-12-03",
+        "note": "本机已装并启用"
       },
       "upstream": "https://github.com/zhz8888/dsh-ios-simulator-helper",
       "sources": [
@@ -274,7 +274,7 @@
         "status": "local-run",
         "dshVersion": "0.2.2-rc.5",
         "pluginVersion": "0.2.5",
-        "date": "2026-11-30",
+        "date": "2026-12-03",
         "note": "本机已装并启用"
       },
       "upstream": "https://github.com/A1311981684/dsh-pi-subagent",
@@ -299,7 +299,7 @@
         "dshVersion": "0.2.2-rc.5",
         "pluginVersion": "0.12.5",
         "date": "2026-12-03",
-        "note": "本机已装；2026-12-03 升级到该版本，待重启加载验证"
+        "note": "本机已装并启用"
       },
       "upstream": "https://github.com/shanliuling/dsh-image-gen",
       "sources": [
@@ -322,7 +322,7 @@
         "status": "local-run",
         "dshVersion": "0.2.2-rc.5",
         "pluginVersion": "2.7.2",
-        "date": "2026-11-30",
+        "date": "2026-12-03",
         "note": "本机已装并启用"
       },
       "upstream": "https://github.com/woniuniuniu/dsh-media-desk",
@@ -348,7 +348,7 @@
         "dshVersion": "0.2.2-rc.5",
         "pluginVersion": "0.1.0-rc.16",
         "date": "2026-12-03",
-        "note": "本机已装；2026-12-03 升级到该版本，待重启加载验证"
+        "note": "本机已装并启用"
       },
       "upstream": "https://github.com/ZSeven-W/dsh-openpencil",
       "sources": [
@@ -395,8 +395,8 @@
         "status": "local-run",
         "dshVersion": "0.2.2-rc.5",
         "pluginVersion": "0.1.4",
-        "date": "2026-11-30",
-        "note": "本机已装并启用，包内 8 个 row（wallpaper/appearance/archive-manager/media-blocks/image-generation/visualize/turn-guard/codex-bridge）；因是打包体，归入工具而非拆散归类"
+        "date": "2026-12-03",
+        "note": "本机已装并启用"
       },
       "upstream": "https://github.com/xiaoxiao44443/dfy-dsh-plugins",
       "sources": [
@@ -421,7 +421,7 @@
         "dshVersion": "0.2.2-rc.5",
         "pluginVersion": "0.9.96",
         "date": "2026-12-03",
-        "note": "本机已装；2026-12-03 升级到该版本，待重启加载验证"
+        "note": "本机已装并启用"
       },
       "upstream": "https://github.com/DDDMUC/dsh-free-search",
       "sources": [
@@ -468,7 +468,7 @@
         "dshVersion": "0.2.2-rc.5",
         "pluginVersion": "0.3.0",
         "date": "2026-12-03",
-        "note": "本机已装；2026-12-03 升级到该版本，待重启加载验证"
+        "note": "本机已装并启用"
       },
       "upstream": "https://github.com/SAOS-3624/dsh-see-now",
       "sources": [
@@ -491,9 +491,9 @@
       "verified": {
         "status": "local-run",
         "dshVersion": "0.2.2-rc.5",
-        "pluginVersion": "0.3.10",
-        "date": "2026-11-30",
-        "note": "本机以 link: 本地路径安装；上游仓库见 upstream（如未发布 npm 包需自行 clone 构建）"
+        "pluginVersion": "0.4.5",
+        "date": "2026-12-03",
+        "note": "本机已装并启用"
       },
       "upstream": "https://github.com/Fei2411/DS-Bot",
       "sources": [
@@ -517,7 +517,7 @@
         "dshVersion": "0.2.2-rc.5",
         "pluginVersion": "0.1.32",
         "date": "2026-12-03",
-        "note": "本机已装；2026-12-03 升级到该版本，待重启加载验证"
+        "note": "本机已装并启用"
       },
       "upstream": "https://github.com/NanmiCoder/dsh-agent-teams",
       "sources": [
@@ -540,7 +540,7 @@
         "dshVersion": "0.2.2-rc.5",
         "pluginVersion": "2.5.4",
         "date": "2026-12-03",
-        "note": "本机已装；2026-12-03 升级到该版本，待重启加载验证"
+        "note": "本机已装并启用"
       },
       "upstream": "https://github.com/c1overzz/dsh-bili-scroll",
       "sources": [
@@ -563,7 +563,7 @@
         "dshVersion": "0.2.2-rc.5",
         "pluginVersion": "5.11.0",
         "date": "2026-12-03",
-        "note": "本机已装；2026-12-03 升级到该版本，待重启加载验证"
+        "note": "本机已装并启用"
       },
       "upstream": "https://github.com/xmanrui/dsh-im",
       "sources": [
@@ -587,7 +587,7 @@
         "dshVersion": "0.2.2-rc.5",
         "pluginVersion": "0.2.0",
         "date": "2026-12-03",
-        "note": "本机已装并启用（2026-12-03 复核版本）"
+        "note": "本机已装并启用"
       },
       "upstream": "https://github.com/nishit130/dsh-notification",
       "sources": [
@@ -610,7 +610,7 @@
         "dshVersion": "0.2.2-rc.5",
         "pluginVersion": "5.36.1",
         "date": "2026-12-03",
-        "note": "本机已装；2026-12-03 升级到该版本，待重启加载验证"
+        "note": "本机已装并启用"
       },
       "upstream": "https://github.com/dingminhua/dsh-connect-workbuddy",
       "sources": [
@@ -634,7 +634,7 @@
         "dshVersion": "0.2.2-rc.5",
         "pluginVersion": "1.7.1",
         "date": "2026-12-03",
-        "note": "本机已装并启用（2026-12-03 复核版本）"
+        "note": "本机已装并启用"
       },
       "upstream": "https://github.com/lcestou/dsh-oh-my-claude",
       "sources": [
@@ -658,8 +658,8 @@
         "status": "local-run",
         "dshVersion": "0.2.2-rc.5",
         "pluginVersion": "2.7.2",
-        "date": "2026-11-30",
-        "note": "本机以 link: 本地路径安装；上游仓库见 upstream（如未发布 npm 包需自行 clone 构建）"
+        "date": "2026-12-03",
+        "note": "本机已装并启用"
       },
       "upstream": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
       "sources": [
@@ -683,7 +683,7 @@
         "dshVersion": "0.2.2-rc.5",
         "pluginVersion": "3.27.6",
         "date": "2026-12-03",
-        "note": "本机已装并启用（2026-12-03 复核版本）"
+        "note": "本机已装并启用"
       },
       "upstream": "https://github.com/liustack/modlens",
       "sources": [
@@ -707,7 +707,7 @@
         "dshVersion": "0.2.2-rc.5",
         "pluginVersion": "2.13.2",
         "date": "2026-12-03",
-        "note": "本机已装并启用（2026-12-03 复核版本）"
+        "note": "本机已装并启用"
       },
       "upstream": "https://github.com/shaobeichen/dsh-pocket",
       "sources": [
@@ -731,8 +731,8 @@
         "status": "local-run",
         "dshVersion": "0.2.2-rc.5",
         "pluginVersion": "1.7.14",
-        "date": "2026-11-30",
-        "note": "本机已装并启用，含 4 个 row（purge/redteam/presets/redteam-store/redteam-ui）。打包描述自称“辅助学习与动手实验”，与实际提供的指令清洗/红队能力存在口径差，清单按实际能力记录"
+        "date": "2026-12-03",
+        "note": "本机已装并启用"
       },
       "upstream": "https://github.com/kingcharleslzy-ai/dsh-purge",
       "sources": [
