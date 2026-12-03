@@ -4,6 +4,11 @@ on:
   push:
     branches: [main]
     paths: ['site/**', 'data/**', '.github/workflows/pages.yml']
+  # sync-latest 用 GITHUB_TOKEN 推送，GitHub 不会用它触发下游 workflow，
+  # 所以每日同步后必须由 workflow_run 显式唤醒部署，否则站点数据会冻在旧版本。
+  workflow_run:
+    workflows: ["sync-latest"]
+    types: [completed]
   workflow_dispatch:
 
 permissions:
@@ -17,12 +22,17 @@ concurrency:
 
 jobs:
   deploy:
+    # workflow_run 只在同步成功时部署；其他触发方式照常
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
     runs-on: ubuntu-latest
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
+        with:
+          # workflow_run 事件里 github.sha 是默认分支最新提交，故显式取同步产出的那个 commit
+          ref: ${{ github.event.workflow_run.head_sha || github.sha }}
 
       - name: 组装站点（site + data）
         run: |
