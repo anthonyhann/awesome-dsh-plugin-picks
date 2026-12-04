@@ -4,7 +4,7 @@
 
 **只收真装过的 DSH 插件。** 一份「团队实测制」的精选清单——每一条都能答出谁验的、什么版本。
 
-`31` 条 · 🟢 本机实测 `31` 条 · 覆盖 `11/15` 类 · `29` 条有公开安装源 · `1` 条有新版
+`31` 条 · 🟢 本机实测 `31` 条 · 覆盖 `11/15` 类 · `29` 条有公开安装源 · `3` 条有新版
 
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
@@ -41,7 +41,7 @@ dsh plugin --profile web add <包名>   # 装完重启 DSH 生效
 | [UI](#ui) | 4 | 4 | — |
 | [主题](#theme) | 1 | 1 | — |
 | [会话](#session) | 1 | 1 | — |
-| [记忆](#memory) | 2 | 2 | — |
+| [记忆](#memory) | 2 | 2 | 2 |
 | [开发](#dev) | 4 | 4 | — |
 | [设计](#design) | 3 | 3 | — |
 | [工具](#tools) | 5 | 5 | — |
@@ -81,8 +81,8 @@ dsh plugin --profile web add <包名>   # 装完重启 DSH 生效
 
 | 状态 | 插件 | 版本 | 最新 | 一句话 |
 |---|---|---|---|---|
-| 🟢 实测 | [dsh-memory（灵枢）](https://github.com/FuRongJun-1999/dsh-memory) | `0.11.3` | `0.11.3` | 灵枢：长期记忆/知识飞轮/递归反思，对话自动沉淀为 md 认知图 |
-| 🟢 实测 | [dsh-mnemon](https://github.com/omdsh-dev/dsh-mnemon) | `0.5.59` | `0.5.59` | 可组合视图式上下文：三层记忆（Runtime/Documents/Memory Spaces）+自进化技能 |
+| 🟢 实测 | [dsh-memory（灵枢）](https://github.com/FuRongJun-1999/dsh-memory) | `0.11.3` | `0.11.4` ⬆ | 灵枢：长期记忆/知识飞轮/递归反思，对话自动沉淀为 md 认知图 |
+| 🟢 实测 | [dsh-mnemon](https://github.com/omdsh-dev/dsh-mnemon) | `0.5.59` | `0.5.60` ⬆ | 可组合视图式上下文：三层记忆（Runtime/Documents/Memory Spaces）+自进化技能 |
 
 ### 开发
 
@@ -131,7 +131,7 @@ dsh plugin --profile web add <包名>   # 装完重启 DSH 生效
 | 状态 | 插件 | 版本 | 最新 | 一句话 |
 |---|---|---|---|---|
 | 🟢 实测 | [dsh-connect-workbuddy](https://github.com/dingminhua/dsh-connect-workbuddy) | `5.36.1` | `5.36.1` | 接入本机 WorkBuddy 模型（国内+国际），积分倍率自动读取、账号池换号 |
-| 🟢 实测 | [dsh-oh-my-claude](https://github.com/lcestou/dsh-oh-my-claude) | `1.7.1` | `1.7.2` ⬆ | 已登录 Claude Code CLI 变 provider：实时模型/会话恢复/审批/远程 SSH |
+| 🟢 实测 | [dsh-oh-my-claude](https://github.com/lcestou/dsh-oh-my-claude) | `1.7.1` | `1.7.3` ⬆ | 已登录 Claude Code CLI 变 provider：实时模型/会话恢复/审批/远程 SSH |
 | 🟢 实测 | [dsh-our-free-model](https://github.com/Ebony-Vinyl/dsh-our-free-model) *（本地包）* | `2.7.2` | — | 免登录免 Key 用前沿模型，10 个账号渠道+本地 OpenAI 网关+积分看板 |
 | 🟢 实测 | [modlens](https://github.com/liustack/modlens) | `3.27.6` | `3.27.6` | 给纯文本模型接视觉：经 Antigravity CLI 读图与看屏 |
 
@@ -144,11 +144,13 @@ dsh plugin --profile web add <包名>   # 装完重启 DSH 生效
 
 ## 该升级了
 
-以下 1 条本机实测版本落后于 npm 最新版（数据每日自动同步）：
+以下 3 条本机实测版本落后于 npm 最新版（数据每日自动同步）：
 
 | 插件 | 本机实测 | npm 最新 |
 |---|---|---|
-| [dsh-oh-my-claude](https://github.com/lcestou/dsh-oh-my-claude) | `1.7.1` | `1.7.2` |
+| [dsh-memory（灵枢）](https://github.com/FuRongJun-1999/dsh-memory) | `0.11.3` | `0.11.4` |
+| [dsh-mnemon](https://github.com/omdsh-dev/dsh-mnemon) | `0.5.59` | `0.5.60` |
+| [dsh-oh-my-claude](https://github.com/lcestou/dsh-oh-my-claude) | `1.7.1` | `1.7.3` |
 
 清单记的是**我们实际跑过的版本**，不是最新版——这是它的立身之本。但版本落后会带来已知 bug 与缺失特性，所以单独列出来供升级决策。
 
