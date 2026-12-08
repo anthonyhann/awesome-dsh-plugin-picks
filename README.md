@@ -4,7 +4,7 @@
 
 **只收真装过的 DSH 插件。** 一份「团队实测制」的精选清单——每一条都能答出谁验的、什么版本。
 
-`31` 条 · 🟢 本机实测 `31` 条 · 覆盖 `11/15` 类 · `29` 条有公开安装源 · `10` 条有新版
+`31` 条 · 🟢 本机实测 `31` 条 · 覆盖 `11/15` 类 · `29` 条有公开安装源 · `11` 条有新版
 
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
@@ -47,7 +47,7 @@ dsh plugin --profile web add <包名>   # 装完重启 DSH 生效
 | [工具](#tools) | 5 | 5 | 2 |
 | [工作流](#workflow) | 3 | 3 | — |
 | [通知](#notify) | 2 | 2 | 1 |
-| [模型接入](#model) | 4 | 4 | 2 |
+| [模型接入](#model) | 4 | 4 | 3 |
 | [开发运行时](#runtime) | 2 | 2 | 1 |
 
 ## 目录
@@ -75,14 +75,14 @@ dsh plugin --profile web add <包名>   # 装完重启 DSH 生效
 
 | 状态 | 插件 | 版本 | 最新 | 一句话 |
 |---|---|---|---|---|
-| 🟢 实测 | [dsh-context](https://github.com/bowenliang123/dsh-context) | `0.90.1` | `0.91.0` ⬆ | 上下文透视与管理：dashboard + context 命令，看清上下文由什么构成、怎么变化 |
+| 🟢 实测 | [dsh-context](https://github.com/bowenliang123/dsh-context) | `0.90.1` | `0.91.1` ⬆ | 上下文透视与管理：dashboard + context 命令，看清上下文由什么构成、怎么变化 |
 
 ### 记忆
 
 | 状态 | 插件 | 版本 | 最新 | 一句话 |
 |---|---|---|---|---|
-| 🟢 实测 | [dsh-memory（灵枢）](https://github.com/FuRongJun-1999/dsh-memory) | `0.11.3` | `0.11.4` ⬆ | 灵枢：长期记忆/知识飞轮/递归反思，对话自动沉淀为 md 认知图 |
-| 🟢 实测 | [dsh-mnemon](https://github.com/omdsh-dev/dsh-mnemon) | `0.5.59` | `0.5.62` ⬆ | 可组合视图式上下文：三层记忆（Runtime/Documents/Memory Spaces）+自进化技能 |
+| 🟢 实测 | [dsh-memory（灵枢）](https://github.com/FuRongJun-1999/dsh-memory) | `0.11.3` | `0.12.0` ⬆ | 灵枢：长期记忆/知识飞轮/递归反思，对话自动沉淀为 md 认知图 |
+| 🟢 实测 | [dsh-mnemon](https://github.com/omdsh-dev/dsh-mnemon) | `0.5.59` | `0.5.63` ⬆ | 可组合视图式上下文：三层记忆（Runtime/Documents/Memory Spaces）+自进化技能 |
 
 ### 开发
 
@@ -97,7 +97,7 @@ dsh plugin --profile web add <包名>   # 装完重启 DSH 生效
 
 | 状态 | 插件 | 版本 | 最新 | 一句话 |
 |---|---|---|---|---|
-| 🟢 实测 | [dsh-image-gen](https://github.com/shanliuling/dsh-image-gen) | `0.12.5` | `0.12.6` ⬆ | 统一生图入口：Gemini/OpenAI/Seedream/DashScope/本地 ComfyUI |
+| 🟢 实测 | [dsh-image-gen](https://github.com/shanliuling/dsh-image-gen) | `0.12.5` | `0.12.7` ⬆ | 统一生图入口：Gemini/OpenAI/Seedream/DashScope/本地 ComfyUI |
 | 🟢 实测 | [dsh-media-desk](https://github.com/woniuniuniu/dsh-media-desk) | `2.7.2` | `2.7.2` | 一句话记灵感一键成稿：口播脚本/标题/封面/配图/黑白线稿分镜 |
 | 🟢 实测 | [dsh-openpencil](https://github.com/ZSeven-W/dsh-openpencil) | `0.1.0-rc.16` | `0.1.0-rc.16` | .op 设计稿无头渲染、只读画布预览与受管编辑器 |
 
@@ -107,9 +107,9 @@ dsh plugin --profile web add <包名>   # 装完重启 DSH 生效
 |---|---|---|---|---|
 | 🟢 实测 | [anysearch-dsh](https://github.com/anysearch-team/anysearch-dsh) | `0.1.8` | `0.1.8` | AnySearch 的搜索/抓取 provider 与进阶工具，接进 DSH 的 web 能力层 |
 | 🟢 实测 | [dsh-bundle (dfy)](https://github.com/xiaoxiao44443/dfy-dsh-plugins) | `0.1.4` | `0.1.4` | 八合一套装：壁纸/外观/归档管理/媒体块/生图/可视化/任务守卫/Codex 桥 |
-| 🟢 实测 | [dsh-free-search](https://github.com/DDDMUC/dsh-free-search) | `0.9.96` | `0.9.100` ⬆ | 27 引擎免费搜索：智能路由+中英语言池+平台搜索+域黑名单 |
+| 🟢 实测 | [dsh-free-search](https://github.com/DDDMUC/dsh-free-search) | `0.9.96` | `1.0.2` ⬆ | 27 引擎免费搜索：智能路由+中英语言池+平台搜索+域黑名单 |
 | 🟢 实测 | [dsh-ops](https://github.com/T-Auto/dsh-ops) | `0.5.7` | `0.5.7` | 跨平台原生文件与 PTC 工具集（Windows/Linux/macOS），含 Windows 侧的 Bash/PowerShell 集成 |
-| 🟢 实测 | [dsh-see-now](https://github.com/SAOS-3624/dsh-see-now) | `0.3.0` | `0.4.1` ⬆ | 实时看屏幕/摄像头：按画面变化挑帧，只把变了的几帧拼成一张图 |
+| 🟢 实测 | [dsh-see-now](https://github.com/SAOS-3624/dsh-see-now) | `0.3.0` | `0.4.2` ⬆ | 实时看屏幕/摄像头：按画面变化挑帧，只把变了的几帧拼成一张图 |
 
 ### 工作流
 
@@ -130,10 +130,10 @@ dsh plugin --profile web add <包名>   # 装完重启 DSH 生效
 
 | 状态 | 插件 | 版本 | 最新 | 一句话 |
 |---|---|---|---|---|
-| 🟢 实测 | [dsh-connect-workbuddy](https://github.com/dingminhua/dsh-connect-workbuddy) | `5.36.1` | `5.38.4` ⬆ | 接入本机 WorkBuddy 模型（国内+国际），积分倍率自动读取、账号池换号 |
-| 🟢 实测 | [dsh-oh-my-claude](https://github.com/lcestou/dsh-oh-my-claude) | `1.7.1` | `1.7.4` ⬆ | 已登录 Claude Code CLI 变 provider：实时模型/会话恢复/审批/远程 SSH |
+| 🟢 实测 | [dsh-connect-workbuddy](https://github.com/dingminhua/dsh-connect-workbuddy) | `5.36.1` | `5.38.9` ⬆ | 接入本机 WorkBuddy 模型（国内+国际），积分倍率自动读取、账号池换号 |
+| 🟢 实测 | [dsh-oh-my-claude](https://github.com/lcestou/dsh-oh-my-claude) | `1.7.1` | `1.7.5` ⬆ | 已登录 Claude Code CLI 变 provider：实时模型/会话恢复/审批/远程 SSH |
 | 🟢 实测 | [dsh-our-free-model](https://github.com/Ebony-Vinyl/dsh-our-free-model) *（本地包）* | `2.7.2` | — | 免登录免 Key 用前沿模型，10 个账号渠道+本地 OpenAI 网关+积分看板 |
-| 🟢 实测 | [modlens](https://github.com/liustack/modlens) | `3.27.6` | `3.27.6` | 给纯文本模型接视觉：经 Antigravity CLI 读图与看屏 |
+| 🟢 实测 | [modlens](https://github.com/liustack/modlens) | `3.27.6` | `3.28.1` ⬆ | 给纯文本模型接视觉：经 Antigravity CLI 读图与看屏 |
 
 ### 开发运行时
 
@@ -144,20 +144,21 @@ dsh plugin --profile web add <包名>   # 装完重启 DSH 生效
 
 ## 该升级了
 
-以下 10 条本机实测版本落后于 npm 最新版（数据每日自动同步）：
+以下 11 条本机实测版本落后于 npm 最新版（数据每日自动同步）：
 
 | 插件 | 本机实测 | npm 最新 |
 |---|---|---|
-| [dsh-connect-workbuddy](https://github.com/dingminhua/dsh-connect-workbuddy) | `5.36.1` | `5.38.4` |
-| [dsh-context](https://github.com/bowenliang123/dsh-context) | `0.90.1` | `0.91.0` |
-| [dsh-free-search](https://github.com/DDDMUC/dsh-free-search) | `0.9.96` | `0.9.100` |
+| [dsh-connect-workbuddy](https://github.com/dingminhua/dsh-connect-workbuddy) | `5.36.1` | `5.38.9` |
+| [dsh-context](https://github.com/bowenliang123/dsh-context) | `0.90.1` | `0.91.1` |
+| [dsh-free-search](https://github.com/DDDMUC/dsh-free-search) | `0.9.96` | `1.0.2` |
 | [dsh-im](https://github.com/xmanrui/dsh-im) | `5.11.0` | `5.12.0` |
-| [dsh-image-gen](https://github.com/shanliuling/dsh-image-gen) | `0.12.5` | `0.12.6` |
-| [dsh-memory（灵枢）](https://github.com/FuRongJun-1999/dsh-memory) | `0.11.3` | `0.11.4` |
-| [dsh-mnemon](https://github.com/omdsh-dev/dsh-mnemon) | `0.5.59` | `0.5.62` |
-| [dsh-oh-my-claude](https://github.com/lcestou/dsh-oh-my-claude) | `1.7.1` | `1.7.4` |
+| [dsh-image-gen](https://github.com/shanliuling/dsh-image-gen) | `0.12.5` | `0.12.7` |
+| [dsh-memory（灵枢）](https://github.com/FuRongJun-1999/dsh-memory) | `0.11.3` | `0.12.0` |
+| [dsh-mnemon](https://github.com/omdsh-dev/dsh-mnemon) | `0.5.59` | `0.5.63` |
+| [dsh-oh-my-claude](https://github.com/lcestou/dsh-oh-my-claude) | `1.7.1` | `1.7.5` |
 | [dsh-pocket](https://github.com/shaobeichen/dsh-pocket) | `2.13.2` | `2.13.3` |
-| [dsh-see-now](https://github.com/SAOS-3624/dsh-see-now) | `0.3.0` | `0.4.1` |
+| [dsh-see-now](https://github.com/SAOS-3624/dsh-see-now) | `0.3.0` | `0.4.2` |
+| [modlens](https://github.com/liustack/modlens) | `3.27.6` | `3.28.1` |
 
 清单记的是**我们实际跑过的版本**，不是最新版——这是它的立身之本。但版本落后会带来已知 bug 与缺失特性，所以单独列出来供升级决策。
 
