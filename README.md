@@ -4,7 +4,7 @@
 
 **只收真装过的 DSH 插件。** 一份「团队实测制」的精选清单——每一条都能答出谁验的、什么版本。
 
-`31` 条 · 🟢 本机实测 `31` 条 · 覆盖 `11/15` 类 · `29` 条有公开安装源 · `19` 条有新版
+`31` 条 · 🟢 本机实测 `31` 条 · 覆盖 `11/15` 类 · `29` 条有公开安装源 · `20` 条有新版
 
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
@@ -42,7 +42,7 @@ dsh plugin --profile web add <包名>   # 装完重启 DSH 生效
 | [主题](#theme) | 1 | 1 | — |
 | [会话](#session) | 1 | 1 | 1 |
 | [记忆](#memory) | 2 | 2 | 2 |
-| [开发](#dev) | 4 | 4 | 1 |
+| [开发](#dev) | 4 | 4 | 2 |
 | [设计](#design) | 3 | 3 | 2 |
 | [工具](#tools) | 5 | 5 | 5 |
 | [工作流](#workflow) | 3 | 3 | 1 |
@@ -82,13 +82,13 @@ dsh plugin --profile web add <包名>   # 装完重启 DSH 生效
 | 状态 | 插件 | 版本 | 最新 | 一句话 |
 |---|---|---|---|---|
 | 🟢 实测 | [dsh-memory（灵枢）](https://github.com/FuRongJun-1999/dsh-memory) | `0.11.3` | `0.12.1` ⬆ | 灵枢：长期记忆/知识飞轮/递归反思，对话自动沉淀为 md 认知图 |
-| 🟢 实测 | [dsh-mnemon](https://github.com/omdsh-dev/dsh-mnemon) | `0.5.59` | `0.5.71` ⬆ | 可组合视图式上下文：三层记忆（Runtime/Documents/Memory Spaces）+自进化技能 |
+| 🟢 实测 | [dsh-mnemon](https://github.com/omdsh-dev/dsh-mnemon) | `0.5.59` | `0.5.72` ⬆ | 可组合视图式上下文：三层记忆（Runtime/Documents/Memory Spaces）+自进化技能 |
 
 ### 开发
 
 | 状态 | 插件 | 版本 | 最新 | 一句话 |
 |---|---|---|---|---|
-| 🟢 实测 | [dsh-android](https://github.com/ZSeven-W/dsh-android) | `0.1.0-rc.13` | `0.1.0-rc.13` | Android 模拟器与 USB 真机：纯 adb 驱动，实时流+点按+文字输入 |
+| 🟢 实测 | [dsh-android](https://github.com/ZSeven-W/dsh-android) | `0.1.0-rc.13` | `0.1.0-rc.14` ⬆ | Android 模拟器与 USB 真机：纯 adb 驱动，实时流+点按+文字输入 |
 | 🟢 实测 | [dsh-ego-browser](https://github.com/omdsh-dev/dsh-ego-browser) | `0.15.3` | `0.17.3` ⬆ | Agent 浏览器：把浏览器自动化封装成 34 个结构化工具，内置 ego-lite 运行时与实时观察窗 |
 | 🟢 实测 | [dsh-ios-simulator-helper](https://github.com/zhz8888/dsh-ios-simulator-helper) | `1.3.2` | `1.3.2` | Xcode 项目发现与脚手架、模拟器启停装卸、截图日志与 idb UI 自动化 |
 | 🟢 实测 | [dsh-pi-subagent](https://github.com/A1311981684/dsh-pi-subagent) | `0.2.5` | `0.2.5` | 把 pi-dev 当子代理：每次委派一个子进程并投影成可查的 DSH 子会话 |
@@ -144,12 +144,13 @@ dsh plugin --profile web add <包名>   # 装完重启 DSH 生效
 
 ## 该升级了
 
-以下 19 条本机实测版本落后于 npm 最新版（数据每日自动同步）：
+以下 20 条本机实测版本落后于 npm 最新版（数据每日自动同步）：
 
 | 插件 | 本机实测 | npm 最新 |
 |---|---|---|
 | [anysearch-dsh](https://github.com/anysearch-team/anysearch-dsh) | `0.1.8` | `0.2.0` |
 | [dsh-agent-teams](https://github.com/NanmiCoder/dsh-agent-teams) | `0.1.32` | `0.1.34` |
+| [dsh-android](https://github.com/ZSeven-W/dsh-android) | `0.1.0-rc.13` | `0.1.0-rc.14` |
 | [dsh-bundle (dfy)](https://github.com/xiaoxiao44443/dfy-dsh-plugins) | `0.1.4` | `0.1.5` |
 | [dsh-connect-workbuddy](https://github.com/dingminhua/dsh-connect-workbuddy) | `5.36.1` | `5.41.0` |
 | [dsh-context](https://github.com/bowenliang123/dsh-context) | `0.90.1` | `0.97.0` |
@@ -158,7 +159,7 @@ dsh plugin --profile web add <包名>   # 装完重启 DSH 生效
 | [dsh-im](https://github.com/xmanrui/dsh-im) | `5.11.0` | `5.14.1` |
 | [dsh-image-gen](https://github.com/shanliuling/dsh-image-gen) | `0.12.5` | `0.13.0` |
 | [dsh-memory（灵枢）](https://github.com/FuRongJun-1999/dsh-memory) | `0.11.3` | `0.12.1` |
-| [dsh-mnemon](https://github.com/omdsh-dev/dsh-mnemon) | `0.5.59` | `0.5.71` |
+| [dsh-mnemon](https://github.com/omdsh-dev/dsh-mnemon) | `0.5.59` | `0.5.72` |
 | [dsh-oh-my-claude](https://github.com/lcestou/dsh-oh-my-claude) | `1.7.1` | `1.8.0` |
 | [dsh-openpencil](https://github.com/ZSeven-W/dsh-openpencil) | `0.1.0-rc.16` | `0.1.0-rc.17` |
 | [dsh-ops](https://github.com/T-Auto/dsh-ops) | `0.5.7` | `0.5.8` |
