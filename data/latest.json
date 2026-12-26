@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T08:51:34.390Z",
+  "generatedAt": "2026-12-26T08:29:28.236Z",
   "registry": "https://registry.npmjs.org",
   "checked": 27,
   "failed": 0,
@@ -11,28 +11,23 @@
     },
     "dsh-context": {
       "id": "dsh-context",
-      "latest": "0.100.0",
-      "publishedAt": "2026-12-25T01:11:53.151Z"
-    },
-    "@changfenhuang/dsh-annotation": {
-      "id": "@changfenhuang/dsh-annotation",
-      "latest": "1.4.11",
-      "publishedAt": "2026-10-01T07:53:34.316Z"
+      "latest": "0.100.1",
+      "publishedAt": "2026-12-25T22:43:49.592Z"
     },
     "dsh-mnemon": {
       "id": "dsh-mnemon",
-      "latest": "1.0.5",
-      "publishedAt": "2026-12-24T20:05:08.086Z"
-    },
-    "dsh-ego-browser": {
-      "id": "dsh-ego-browser",
-      "latest": "0.18.0",
-      "publishedAt": "2026-12-24T13:06:06.501Z"
+      "latest": "1.0.6",
+      "publishedAt": "2026-12-25T18:42:39.328Z"
     },
     "@nagi-ovo/dsh-visualize": {
       "id": "@nagi-ovo/dsh-visualize",
       "latest": "0.1.11",
       "publishedAt": "2026-12-11T15:02:07.177Z"
+    },
+    "@changfenhuang/dsh-annotation": {
+      "id": "@changfenhuang/dsh-annotation",
+      "latest": "1.4.11",
+      "publishedAt": "2026-10-01T07:53:34.316Z"
     },
     "@vlln/dsh-navbar": {
       "id": "@vlln/dsh-navbar",
@@ -42,27 +37,42 @@
     "@furongjun1999/dsh-memory": {
       "id": "@furongjun1999/dsh-memory",
       "latest": "0.12.1",
-      "publishedAt": "2026-12-24T15:33:31.031Z"
+      "publishedAt": "2026-12-26T03:28:10.362Z"
+    },
+    "dsh-ego-browser": {
+      "id": "dsh-ego-browser",
+      "latest": "0.18.0",
+      "publishedAt": "2026-12-24T13:06:06.501Z"
+    },
+    "dsh-image-gen": {
+      "id": "dsh-image-gen",
+      "latest": "0.14.3",
+      "publishedAt": "2026-12-25T10:14:07.039Z"
     },
     "dsh-pi-subagent": {
       "id": "dsh-pi-subagent",
       "latest": "0.2.5",
       "publishedAt": "2026-11-13T08:31:31.160Z"
     },
+    "dsh-media-desk": {
+      "id": "dsh-media-desk",
+      "latest": "2.7.2",
+      "publishedAt": "2026-11-15T17:12:12.697Z"
+    },
     "@zseven-w/dsh-android": {
       "id": "@zseven-w/dsh-android",
       "latest": "0.1.0-rc.14",
       "publishedAt": "2026-12-18T19:38:03.843Z"
     },
-    "dsh-image-gen": {
-      "id": "dsh-image-gen",
-      "latest": "0.14.2",
-      "publishedAt": "2026-12-23T14:55:46.517Z"
+    "dsh-free-search": {
+      "id": "dsh-free-search",
+      "latest": "1.5.2",
+      "publishedAt": "2026-12-26T01:45:02.018Z"
     },
-    "dsh-media-desk": {
-      "id": "dsh-media-desk",
-      "latest": "2.7.2",
-      "publishedAt": "2026-11-15T17:12:12.697Z"
+    "@anysearch/anysearch-dsh": {
+      "id": "@anysearch/anysearch-dsh",
+      "latest": "0.2.0",
+      "publishedAt": "2026-12-15T15:38:29.312Z"
     },
     "@zseven-w/dsh-openpencil": {
       "id": "@zseven-w/dsh-openpencil",
@@ -74,65 +84,55 @@
       "latest": "0.5.11",
       "publishedAt": "2026-12-22T11:14:50.852Z"
     },
+    "@zhz8888/dsh-ios-simulator-helper": {
+      "id": "@zhz8888/dsh-ios-simulator-helper",
+      "latest": "1.3.2",
+      "publishedAt": "2026-11-21T09:35:34.727Z"
+    },
     "dsh-see-now": {
       "id": "dsh-see-now",
       "latest": "0.4.2",
       "publishedAt": "2026-12-07T17:10:19.542Z"
-    },
-    "dsh-free-search": {
-      "id": "dsh-free-search",
-      "latest": "1.4.10",
-      "publishedAt": "2026-12-24T10:02:06.139Z"
-    },
-    "@anysearch/anysearch-dsh": {
-      "id": "@anysearch/anysearch-dsh",
-      "latest": "0.2.0",
-      "publishedAt": "2026-12-15T15:38:29.312Z"
     },
     "dsh-bili-scroll": {
       "id": "dsh-bili-scroll",
       "latest": "2.5.4",
       "publishedAt": "2026-12-01T04:16:02.341Z"
     },
-    "@zhz8888/dsh-ios-simulator-helper": {
-      "id": "@zhz8888/dsh-ios-simulator-helper",
-      "latest": "1.3.2",
-      "publishedAt": "2026-11-21T09:35:34.727Z"
-    },
     "dsh-connect-workbuddy": {
       "id": "dsh-connect-workbuddy",
-      "latest": "5.43.4",
-      "publishedAt": "2026-12-25T06:07:36.989Z"
-    },
-    "dsh-notification": {
-      "id": "dsh-notification",
-      "latest": "0.2.0",
-      "publishedAt": "2026-11-12T11:43:30.927Z"
-    },
-    "@nanmicoder/dsh-agent-teams": {
-      "id": "@nanmicoder/dsh-agent-teams",
-      "latest": "0.1.34",
-      "publishedAt": "2026-12-13T18:44:21.190Z"
-    },
-    "@xmanrui/dsh-im": {
-      "id": "@xmanrui/dsh-im",
-      "latest": "5.14.1",
-      "publishedAt": "2026-12-14T16:39:39.835Z"
+      "latest": "5.43.5",
+      "publishedAt": "2026-12-26T06:30:25.458Z"
     },
     "@dfy-plugins/dsh-bundle": {
       "id": "@dfy-plugins/dsh-bundle",
       "latest": "0.1.5",
       "publishedAt": "2026-12-14T13:09:21.009Z"
     },
-    "dsh-oh-my-claude": {
-      "id": "dsh-oh-my-claude",
-      "latest": "1.8.2",
-      "publishedAt": "2026-12-24T09:30:09.818Z"
+    "@nanmicoder/dsh-agent-teams": {
+      "id": "@nanmicoder/dsh-agent-teams",
+      "latest": "0.1.34",
+      "publishedAt": "2026-12-13T18:44:21.190Z"
+    },
+    "dsh-notification": {
+      "id": "dsh-notification",
+      "latest": "0.2.0",
+      "publishedAt": "2026-11-12T11:43:30.927Z"
+    },
+    "@xmanrui/dsh-im": {
+      "id": "@xmanrui/dsh-im",
+      "latest": "5.15.0",
+      "publishedAt": "2026-12-26T04:52:16.360Z"
     },
     "dsh-pocket": {
       "id": "dsh-pocket",
       "latest": "2.13.4",
       "publishedAt": "2026-12-16T08:44:53.349Z"
+    },
+    "dsh-oh-my-claude": {
+      "id": "dsh-oh-my-claude",
+      "latest": "1.8.2",
+      "publishedAt": "2026-12-24T09:30:09.818Z"
     },
     "@liustack/modlens": {
       "id": "@liustack/modlens",
